@@ -7,3 +7,4 @@ Assumption: Schinzel's Hypothesis H.
 Verification: AI-assisted mathematical review; independent human verification not yet obtained.
 Problem status: The broader conjecture remains unresolved.
 Historical priority: Undetermined.
+Verification: AI-assisted; no independent human verification yet
