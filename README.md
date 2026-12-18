@@ -1,7 +1,7 @@
 # PrimeIndex
 PrimeIndex: Erdős-related multiplicative-order conjectures
 
-Theorem Status
+Theorem Status: Conditional mathematical theorem.
 ### Mathematical Problem
 
 **Erdős-related multiplicative-order conjectures**
