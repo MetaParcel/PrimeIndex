@@ -1,7 +1,13 @@
 # PrimeIndex
 PrimeIndex: Erdős-related multiplicative-order conjectures
 
-Theorem Status: Conditional mathematical theorem.
+Theorem Status:
+
+Result: Conditional mathematical theorem.
+Assumption: Schinzel's Hypothesis H.
+Verification: AI-assisted mathematical review; independent human verification not yet obtained.
+Problem status: The broader conjecture remains unresolved.
+Historical priority: Undetermined.
 ### Mathematical Problem
 
 **Erdős-related multiplicative-order conjectures**
