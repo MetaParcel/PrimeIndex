@@ -1,0 +1,64 @@
+% Locator notes are printed with standard unsrt.bst.
+@misc{Err,
+ title={Remarque concernant le travail de {A. Schinzel} et {W. Sierpi{\'n}ski}:
+ \emph{Sur certaines hypoth{\`e}ses concernant les nombres premiers} ({Vol. IV} (1958), p.~185--208)},
+ howpublished={Acta Arith. 5(2), 259}, year={1959},
+ doi={10.4064/aa-5-2-259}, note={\DOI{10.4064/aa-5-2-259}}}
+@phdthesis{Fouad,
+ author={Mohamed Anwar Mohamed Fouad}, title={On {Schinzel}--{W{\'o}jcik} problem},
+ school={Universit{\`a} degli Studi Roma Tre}, year={2017},
+ url={https://hdl.handle.net/2307/40420},
+ note={Title-page year. Repository issue date 18 April 2018. \href{https://hdl.handle.net/2307/40420}{Handle 2307/40420}}}
+@article{SS,
+ author={A. Schinzel and W. Sierpi{\'n}ski}, title={Sur certaines hypoth{\`e}ses concernant les nombres premiers},
+ journal={Acta Arith.}, volume={4}, number={3}, pages={185--208}, year={1958},
+ doi={10.4064/aa-4-3-185-208}, note={\DOI{10.4064/aa-4-3-185-208}}}
+@article{W,
+ author={J. W{\'o}jcik}, title={On systems of composite {Lehmer} numbers with prime indices},
+ journal={Colloq. Math.}, volume={69}, number={1}, pages={43--46}, year={1995},
+ doi={10.4064/cm-69-1-43-46}, note={Edited by A. Schinzel. Printed year 1995, indexed as 1996 by IMPAN. \DOI{10.4064/cm-69-1-43-46}}}
+@article{SW,
+ author={A. Schinzel and J. W{\'o}jcik}, title={On a problem in elementary number theory},
+ journal={Math. Proc. Cambridge Philos. Soc.}, volume={112}, number={2}, pages={225--232}, year={1992},
+ doi={10.1017/S0305004100070912}, note={\DOI{10.1017/S0305004100070912}}}
+@article{PS,
+ author={F. Pappalardi and A. Susa}, title={On a problem of {Schinzel} and {W{\'o}jcik} involving equalities between multiplicative orders},
+ journal={Math. Proc. Cambridge Philos. Soc.}, volume={146}, number={2}, pages={303--319}, year={2009},
+ doi={10.1017/S0305004108002053}, note={\DOI{10.1017/S0305004108002053}}}
+@article{Jar,
+ author={O. J{\"a}rviniemi}, title={Equality of orders of a set of integers modulo a prime},
+ journal={Proc. Amer. Math. Soc.}, volume={149}, number={9}, pages={3651--3668}, year={2021},
+ doi={10.1090/proc/15498}, note={See also \arxiv{1912.02554}. \DOI{10.1090/proc/15498}}}
+@article{JP,
+ author={M. Just and P. Pollack}, title={Comparing multiplicative orders mod {$p$}, as {$p$} varies},
+ journal={New York J. Math.}, volume={27}, pages={600--614}, year={2021},
+ note={\href{https://nyjm.albany.edu/j/2021/27-23.html}{Journal text}. Preprint as \emph{Variations on a theme of Schinzel and W{\'o}jcik}, \arxiv{2102.00370}}}
+@article{PV,
+ author={P. Pollack}, title={Two variants of a theorem of {Schinzel} and {W{\'o}jcik} on multiplicative orders},
+ journal={Acta Arith.}, volume={218}, pages={337--345}, year={2025},
+ doi={10.4064/aa240412-9-12}, note={\DOI{10.4064/aa240412-9-12}}}
+@article{PN,
+ author={P. Pollack}, title={Towards a {Schinzel}--{W{\'o}jcik} theorem for number fields},
+ journal={Eur. J. Math.}, volume={11}, number={2}, year={2025},
+ doi={10.1007/s40879-025-00819-8}, note={Article 26. \DOI{10.1007/s40879-025-00819-8}}}
+@article{AP,
+ author={M. Anwar and F. Pappalardi}, title={On simultaneous primitive roots},
+ journal={Acta Arith.}, volume={180}, number={1}, pages={35--43}, year={2017},
+ doi={10.4064/aa8566-3-2017}, note={\DOI{10.4064/aa8566-3-2017}}}
+@article{Anwar,
+ author={M. Anwar}, title={On the {Schinzel}--{W{\'o}jcik} problem under {Hypothesis H}},
+ journal={Math. Proc. Cambridge Philos. Soc.}, volume={180}, number={2}, pages={389--401}, year={2026},
+ doi={10.1017/S0305004125101758}, note={\DOI{10.1017/S0305004125101758}}}
+@article{W3,
+ author={J. W{\'o}jcik}, title={On the composite {Lehmer} numbers with prime indices, {III}},
+ journal={Colloq. Math.}, volume={45}, number={1}, pages={81--90}, year={1981},
+ doi={10.4064/cm-45-1-81-90}, note={\DOI{10.4064/cm-45-1-81-90}}}
+@article{WA,
+ author={J. W{\'o}jcik}, title={On a problem in algebraic number theory},
+ journal={Math. Proc. Cambridge Philos. Soc.}, volume={119}, number={2}, pages={191--200}, year={1996},
+ doi={10.1017/S0305004100074090}, note={\DOI{10.1017/S0305004100074090}}}
+@article{Stewart,
+ author={C. L. Stewart}, title={On divisors of {Lucas} and {Lehmer} numbers},
+ journal={Acta Math.}, volume={211}, pages={291--314}, year={2013},
+ doi={10.1007/s11511-013-0105-y}, note={See also \arxiv{1008.1274}. \DOI{10.1007/s11511-013-0105-y}}}
+
