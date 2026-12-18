@@ -1,0 +1,136 @@
+{
+  "filename": "MISSION_J3_P10_ARCHITECTURE_C_NC1_NC2_DELIVERY_AND_RECOVERY_V1.json",
+  "transaction": "MISSION_J3_P10_ARCHITECTURE_C_NC1_NC2_EDITORIAL_CORRECTION_01",
+  "date_America_Los_Angeles": "2026-12-17",
+  "composition": "C-PDJ-Z2",
+  "priority": "HISTORICAL_PRIORITY_UNDETERMINED",
+  "folder": {
+    "success": true,
+    "id": "1iauTda13eDVCYyVOca7z4KhLUbo4nK8t",
+    "url": "https://drive.google.com/drive/folders/1iauTda13eDVCYyVOca7z4KhLUbo4nK8t",
+    "title": "MISSION_J3_P10_ARCHITECTURE_C_NC1_NC2_EDITORIAL_CORRECTION_01",
+    "parent_id": "1L3juTO-8ZjfxiKR3_bo1LYU7T-DiIio9"
+  },
+  "effective_head": "V45",
+  "verified_uploads": [
+    {
+      "slot": 1,
+      "name": "MISSION_J3_P10_ARCHITECTURE_C_MANUSCRIPT_V2.tex",
+      "id": "1U3X70b623F_JmHfm5tr9j-RsD9TwLW1i",
+      "bytes": 30222,
+      "sha256": "da87ac2514a6ce53bf9314e15cacc02a7829c062609e0c20f36042ec2ba6115b",
+      "mime": "application/x-tex",
+      "parents": [
+        "1iauTda13eDVCYyVOca7z4KhLUbo4nK8t"
+      ],
+      "url": "https://drive.google.com/file/d/1U3X70b623F_JmHfm5tr9j-RsD9TwLW1i/view?usp=drivesdk",
+      "drive_sha256": "da87ac2514a6ce53bf9314e15cacc02a7829c062609e0c20f36042ec2ba6115b",
+      "byte_for_byte_equal": true
+    },
+    {
+      "slot": 2,
+      "name": "MISSION_J3_P10_ARCHITECTURE_C_MANUSCRIPT_V2.pdf",
+      "id": "1WbPjRW2FUKoCVa6CzCClV1osw2zGch8K",
+      "bytes": 205450,
+      "sha256": "f3738e1394c76a1f2d68797ef3d7cbaef81e44d8bae4059132ef144f2879f686",
+      "mime": "application/pdf",
+      "parents": [
+        "1iauTda13eDVCYyVOca7z4KhLUbo4nK8t"
+      ],
+      "url": "https://drive.google.com/file/d/1WbPjRW2FUKoCVa6CzCClV1osw2zGch8K/view?usp=drivesdk",
+      "drive_sha256": "f3738e1394c76a1f2d68797ef3d7cbaef81e44d8bae4059132ef144f2879f686",
+      "byte_for_byte_equal": true
+    },
+    {
+      "slot": 3,
+      "name": "MISSION_J3_P10_ARCHITECTURE_C_NC1_NC2_CORRECTION_REPORT_V1.md",
+      "id": "13rRNDwrTguyKQyEBW6eA8Cs5nCUGnUZC",
+      "bytes": 3436,
+      "sha256": "9f3b786ccbb0f123270d89b3247f22f3f944f93ab0ea97c2e7e12ba6788805ce",
+      "mime": "text/markdown",
+      "parents": [
+        "1iauTda13eDVCYyVOca7z4KhLUbo4nK8t"
+      ],
+      "url": "https://docs.google.com/document/d/13rRNDwrTguyKQyEBW6eA8Cs5nCUGnUZC/edit?usp=drivesdk&ouid=104777972657684341512&rtpof=true&sd=true",
+      "drive_sha256": "9f3b786ccbb0f123270d89b3247f22f3f944f93ab0ea97c2e7e12ba6788805ce",
+      "byte_for_byte_equal": true
+    },
+    {
+      "slot": 4,
+      "name": "MISSION_J3_P10_ARCHITECTURE_C_NC1_NC2_EXACT_DIFF_AND_SEMANTIC_FIDELITY_V1.json",
+      "id": "1W0m0WB6aGqqExwiO8Hpgu2-a_1y-37ZM",
+      "bytes": 9019,
+      "sha256": "a73a1e887af3605aaf10eddb22b44912e2e0ab6b082f0b714cd2a1a2114c0772",
+      "mime": "application/json",
+      "parents": [
+        "1iauTda13eDVCYyVOca7z4KhLUbo4nK8t"
+      ],
+      "url": "https://drive.google.com/file/d/1W0m0WB6aGqqExwiO8Hpgu2-a_1y-37ZM/view?usp=drivesdk",
+      "drive_sha256": "a73a1e887af3605aaf10eddb22b44912e2e0ab6b082f0b714cd2a1a2114c0772",
+      "byte_for_byte_equal": true
+    },
+    {
+      "slot": 5,
+      "name": "MISSION_J3_P10_ARCHITECTURE_C_V2_BUILD_AND_PAGE_VERIFICATION_V1.json",
+      "id": "1qodItA6m5YapT0sBzbhCDxFI_i4q5_jB",
+      "bytes": 281861,
+      "sha256": "8eb7fef16e619decebb6274750dc41147de107496baadfb2c705cb1c71f27072",
+      "mime": "application/json",
+      "parents": [
+        "1iauTda13eDVCYyVOca7z4KhLUbo4nK8t"
+      ],
+      "url": "https://drive.google.com/file/d/1qodItA6m5YapT0sBzbhCDxFI_i4q5_jB/view?usp=drivesdk",
+      "drive_sha256": "8eb7fef16e619decebb6274750dc41147de107496baadfb2c705cb1c71f27072",
+      "byte_for_byte_equal": true
+    },
+    {
+      "slot": 6,
+      "name": "MISSION_J3_P10_ARCHITECTURE_C_V2_SOURCE_AND_AUTHORITY_BINDING_V1.json",
+      "id": "1bkzuylURLkZ0LDZCyc-vbZVVCJJA-vUF",
+      "bytes": 22787,
+      "sha256": "5589255872851f57e85e25690582c81d74ffc237fd283acd50cca85b47eec1b3",
+      "mime": "application/json",
+      "parents": [
+        "1iauTda13eDVCYyVOca7z4KhLUbo4nK8t"
+      ],
+      "url": "https://drive.google.com/file/d/1bkzuylURLkZ0LDZCyc-vbZVVCJJA-vUF/view?usp=drivesdk",
+      "drive_sha256": "5589255872851f57e85e25690582c81d74ffc237fd283acd50cca85b47eec1b3",
+      "byte_for_byte_equal": true
+    },
+    {
+      "slot": 7,
+      "name": "MISSION_J3_P10_ARCHITECTURE_C_NC1_NC2_PACKET_MANIFEST_V1.json",
+      "id": "15arpj-iGgdLB-cop4boQdFqbOGbcb84x",
+      "bytes": 5830,
+      "sha256": "863b54274ea1c30881e7557f94c778dbedc51ae3c9176c513c6b09f17f56a31b",
+      "mime": "application/json",
+      "parents": [
+        "1iauTda13eDVCYyVOca7z4KhLUbo4nK8t"
+      ],
+      "url": "https://drive.google.com/file/d/15arpj-iGgdLB-cop4boQdFqbOGbcb84x/view?usp=drivesdk",
+      "drive_sha256": "863b54274ea1c30881e7557f94c778dbedc51ae3c9176c513c6b09f17f56a31b",
+      "byte_for_byte_equal": true
+    }
+  ],
+  "manifest": {
+    "slot": 7,
+    "mime": "application/json",
+    "filename": "MISSION_J3_P10_ARCHITECTURE_C_NC1_NC2_PACKET_MANIFEST_V1.json",
+    "bytes": 5830,
+    "sha256": "863b54274ea1c30881e7557f94c778dbedc51ae3c9176c513c6b09f17f56a31b"
+  },
+  "verification": "Each recorded object was frozen before upload. Metadata and downloaded bytes matched filename, MIME type, length, SHA-256, ID and parent. Direct binary comparison passed for every listed file.",
+  "detached_verification": "This receipt and its containing ZIP are frozen after slots 1–7. Their own IDs, sizes and SHA-256 values are necessarily external. Use the final delivery message for these last two readbacks.",
+  "transport": "MISSION_J3_P10_ARCHITECTURE_C_NC1_NC2_DOWNLOAD_ALL_V1.zip",
+  "members": [
+    "MISSION_J3_P10_ARCHITECTURE_C_MANUSCRIPT_V2.tex",
+    "MISSION_J3_P10_ARCHITECTURE_C_MANUSCRIPT_V2.pdf",
+    "MISSION_J3_P10_ARCHITECTURE_C_NC1_NC2_CORRECTION_REPORT_V1.md",
+    "MISSION_J3_P10_ARCHITECTURE_C_NC1_NC2_EXACT_DIFF_AND_SEMANTIC_FIDELITY_V1.json",
+    "MISSION_J3_P10_ARCHITECTURE_C_V2_BUILD_AND_PAGE_VERIFICATION_V1.json",
+    "MISSION_J3_P10_ARCHITECTURE_C_V2_SOURCE_AND_AUTHORITY_BINDING_V1.json",
+    "MISSION_J3_P10_ARCHITECTURE_C_NC1_NC2_PACKET_MANIFEST_V1.json",
+    "MISSION_J3_P10_ARCHITECTURE_C_NC1_NC2_DELIVERY_AND_RECOVERY_V1.json"
+  ],
+  "recovery": "Compare the receipt and ZIP to the final message. Test ZIP CRCs, then match the eight direct downloads byte for byte with the members. Check the manifest digest above, then verify its six payload hashes. The V1 bibliography is a separate dependency identified in the manifest."
+}

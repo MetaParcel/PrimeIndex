@@ -1,0 +1,132 @@
+{
+  "filename": "MISSION_J3_P10_ARCHITECTURE_C_NC1_NC2_EXACT_DIFF_AND_SEMANTIC_FIDELITY_V1.json",
+  "transaction": "MISSION_J3_P10_ARCHITECTURE_C_NC1_NC2_EDITORIAL_CORRECTION_01",
+  "date_America_Los_Angeles": "2026-12-17",
+  "composition": "C-PDJ-Z2",
+  "priority": "HISTORICAL_PRIORITY_UNDETERMINED",
+  "V1": {
+    "name": "MISSION_J3_P10_ARCHITECTURE_C_MANUSCRIPT_V1.tex",
+    "id": "17j9UH3sTV_614IWMs8eQVf4w4XWmslf3",
+    "bytes": 30186,
+    "sha256": "a80ae6d630ba8abebb5a047e2e274790a9fd8868a5a9c28bc827d08b915a2128",
+    "mime": "application/x-tex",
+    "parents": [
+      "1QAXxkah-b4vyDq8WarPKg4adwJhEIzNp"
+    ]
+  },
+  "V2": {
+    "filename": "MISSION_J3_P10_ARCHITECTURE_C_MANUSCRIPT_V2.tex",
+    "bytes": 30222,
+    "sha256": "da87ac2514a6ce53bf9314e15cacc02a7829c062609e0c20f36042ec2ba6115b"
+  },
+  "authority": {
+    "name": "MISSION_J3_P10_ARCHITECTURE_C_EDITORIAL_CORRECTION_AND_PRIORITY_DISPOSITION_V1.json",
+    "id": "1UYft9WHCSyUcAUPFH7twDS7XK9Cg4oRC",
+    "bytes": 5143,
+    "sha256": "05a89217703fa409ea54954922551a185739a039376c45039c088a9d15ac2d02",
+    "mime": "application/json",
+    "parents": [
+      "1vjAqL2XTV4Q0SFtLhBxpkCxUiJ356dZX"
+    ]
+  },
+  "offset_rule": "Zero-based byte positions in UTF-8. Apply before-to-after replacements at V1 offsets in descending order.",
+  "edits": [
+    {
+      "id": "NC1",
+      "lines_inclusive": [
+        107,
+        107
+      ],
+      "v1_offset_bytes": 5194,
+      "v2_offset_bytes": 5194,
+      "before": "positive rational tuples",
+      "after": "tuples of positive rationals, each different from 1",
+      "approved": "tuples of positive rationals, each different from 1"
+    },
+    {
+      "id": "NC2",
+      "lines_inclusive": [
+        619,
+        623
+      ],
+      "v1_offset_bytes": 27562,
+      "v2_offset_bytes": 27589,
+      "before": "Given a qualifying tuple from another\nsource, the proof from \\eqref{root} onward uses only the corresponding\nnonlinear instance. In the proof given here, universal H supplies\nboth conclusions in sequence. Admissibility on its own gives neither\nprime-production statement.",
+      "after": "For a tuple satisfying the local data and bounds\nused in \\S5.1, the argument from \\eqref{root} onward\nrequires only the corresponding nonlinear instance of H. The general\nproof uses universal H in sequence. When $K=1$, Dirichlet's theorem\nalready supplies the linear prime values.",
+      "approved": "For a tuple satisfying the local data and bounds used in §5.1, the argument from \\eqref{root} onward requires only the corresponding nonlinear instance of H. The general proof uses universal H in sequence. When $K=1$, Dirichlet’s theorem already supplies the linear prime values."
+    }
+  ],
+  "unified_diff": "--- MISSION_J3_P10_ARCHITECTURE_C_MANUSCRIPT_V1.tex\n+++ MISSION_J3_P10_ARCHITECTURE_C_MANUSCRIPT_V2.tex\n@@ -104,7 +104,7 @@\n $0,\\pm1$ have equal orders at infinitely many prime moduli.\n Pappalardi and Susa \\cite{PS} studied densities for tuples, and\n J\\\"arviniemi \\cite[Cor.~1.2 of the preprint]{Jar} obtained positive density for\n-positive rational tuples under the generalized Riemann hypothesis.\n+tuples of positive rationals, each different from 1 under the generalized Riemann hypothesis.\n For comparisons of orders and extensions to other fields see\n Just and Pollack \\cite{JP} and Pollack \\cite{PV,PN}. Simultaneous primitive\n roots \\cite{AP} and the conditional equal-order constructions of\n@@ -616,11 +616,11 @@\n \\subhead{Dependence of the two applications}\n The first family has $K$ members and the second $K+1$. There is no\n particular second family until a successful $u$ is chosen. Even its\n-degree $L$ depends on $u$. Given a qualifying tuple from another\n-source, the proof from \\eqref{root} onward uses only the corresponding\n-nonlinear instance. In the proof given here, universal H supplies\n-both conclusions in sequence. Admissibility on its own gives neither\n-prime-production statement.\n+degree $L$ depends on $u$. For a tuple satisfying the local data and bounds\n+used in \\S5.1, the argument from \\eqref{root} onward\n+requires only the corresponding nonlinear instance of H. The general\n+proof uses universal H in sequence. When $K=1$, Dirichlet's theorem\n+already supplies the linear prime values.\n \n \\subhead{Compatibility}\n A common parity makes every difference $n-b_i^{m_i}$ odd for the same\n",
+  "hunks": 2,
+  "additional_byte_changes": 0,
+  "exact_reconstruction": true,
+  "environment_sha256_in_source_order_equal_in_both": {
+    "main": [
+      "5e7e65fa7abd8bbb3768f8f59db4daf5d0a82417d93ce649fbd33ec9159961eb"
+    ],
+    "hyp": [
+      "7fae726e7d7b3f9c1f873bd0bd23a66de8dd9bfb6f63aa88929fb4f028d112ee"
+    ],
+    "lemz": [
+      "9132697deaa371e8cb82affd48adecf2767dc68c7ba1b1734591047a90ce5fd5"
+    ],
+    "lemma": [
+      "99510a4553e76d098e9c3e73bd6b48820b34c75937d36945700aa73a7cb88fdc",
+      "12acada8ce759ec1d94ea559790bb500a18d0489bc6f43ea23c43ac9b45e9930",
+      "5b694b0d77d5dfb3c74e6a702b65a151e9f44137c77be81582f77595f2169964",
+      "b87fd160e8947c44d5a87a2a34a1a9a76fa4021eedfa3cc58e910f61e1caf3ac",
+      "0a75a20aa30f07b105beefa5c2a81b747c2b68d43a2f97cddfb8c5f978affa75",
+      "c97ba0ad0a55a0a78c33e73bb982f13f4821009a057bcf4e1afc0e08a0cfd602"
+    ],
+    "prop": [
+      "e004a90e16df443087ac2fbd9e8ee3bbde358bd47eb2a173939854103abe71dc",
+      "3371e2a88b019c27ac51e5017f71d100ad5bb3b73a93b4839e70e7e9cafdbe01",
+      "4f27d75f148a3fb214e50a1c95fb3695bbb3302ede03bbeb37c6ca50b2b2caac"
+    ],
+    "cor": [
+      "5dfc46e4a9b6427307a71d7021e46395251d49d2d3d4dfd2fbc989947e69e4a3",
+      "cc02789d0ed8f8a62f09bf76b8e4841dae037a7c60d1f67d0c779d8d5584fbb2",
+      "aec72900537a6e6fabeb231d5d8fbea051d6c4acc5276756467bf55574c7e0e8"
+    ],
+    "proof": [
+      "1277514fc2828e73d72929c6a01c8d56b362abcc28c3201a01eb4fe544816cf2",
+      "d898febe728de398fc0a29346ca1b3213400c30f1067b0d70ff81819781ab4f9",
+      "4e93f7314344bed493a1b54cc8cacd188a526d5aadc8abffc216f1835bf3ccc3",
+      "1ef42d1db779176de873e422ac4aebb9af2bb4d3d3717be7440355d1a3513ae3",
+      "db3bccf2c1d11ae2e8a4ac9d2c5e3547f357bfa38cb2f3438b0e96b96570d0e6",
+      "a27ab2e35694ea0737626e5cc4eba7b1ee277f27457c7126d261f7ac74c1fc16",
+      "2b89cae2f10281246c28d16935cf9e48b17d40e7f36381cbb0c7b28ac6221df0",
+      "1354940c3b2cf8edfe3d14b8df8a4f2b3a65f0baae87bc7aa4b764191417c2a9",
+      "b47c18fc9fb1f18f8897f2c099bc428036a262ccba9fec5f0f75f029958ae659",
+      "102f83c2945037bcd5b25f69e68ee02ede2a4aa705d0e201950da22439b22936",
+      "ab88540b959a79354c9e59b1f5f4f7df9876a7dbac0c58f4d790a31b6f677f8a",
+      "9b2e95152b41ce7029f797c64d7d045e6b4d2efaa78afb9d3ae4fd3099ab3e99",
+      "905f1bea720a76dca701d52e1f0738ff11c47cd3476d94b66063db4b7e06972b",
+      "e8efba263303ea066dcc62c56335b3bd0263bea2fb8fde4f5ad9d98ec8479963"
+    ],
+    "equation": [
+      "37dda624570dbb200fa68125370be3eb441286bda4dfda3a1fe57994129bb87b",
+      "6fe84315f0e8a1a72e099c2af60c01be5fbfae9264004d9eca4de957f3851b19",
+      "1582adb68bb5711ceb4c5a9fe0cf0fce542e71612ecc9acd71da21c38a6993ee",
+      "59e7280d435ecaca235c72650771ef73345b682adf044f2d9edd8453013e07bd",
+      "1d7a186d15d099bf3287f35c954c6c885df886d22ab976882a94c4fc5f20a365",
+      "2312717e2c4ee163169d0409074e2604b48ef22845e08aba4508ab1527c2f84d",
+      "49230a46ac997eb9c1c7327b55343816a65699ec0d89b3a52d8f269d8be137af",
+      "00c4e0464bdfdc5ff32c32d0ec81ae753c833a205b2cfb662a77684b4a477515"
+    ]
+  },
+  "semantic_fidelity": "PASS",
+  "scope": "Comparison of accepted text and its dependencies. No proof reassessment.",
+  "preserved": [
+    "Lines 75–99 retain the exact multiplicative order, counting distinct primes q not dividing b. All bases share the same prime index p.",
+    "Theorem A retains universal Schinzel H. Choose a finite nonempty set of integers at least two of one parity, with three dividing all or none. Fix every positive quota before obtaining infinitely many distinct common primes p.",
+    "The GRH qualifier belongs to Järviniemi [3], preprint Corollary 1.2. No GRH dependency enters Theorem A.",
+    "Lemma Z remains unconditional. Its data, lifting, distinct shifts and all supporting hypotheses are unchanged.",
+    "Proposition 5.1 and §5.1 still use the linear instance in the general proof. The chosen u fixes the tuple and the nonlinear family. Equation (5) remains in §5.2. Section 7 uses H for that fixed family.",
+    "NC2 treats universal H as sufficient. Dirichlet applies to the singleton linear stage only. No general nonlinear requirement is removed.",
+    "All proof-bearing equations, hypotheses, conclusions, quantifiers, attributions and dependencies are unchanged. The appendix and bibliography are unchanged."
+  ],
+  "owners": "T1PDJ.LEMMA-Z; T1PDJ.LEMMA-Z-LIFT; T1PDJ.THM-J; T1PDJ.PREM-ECONOMY; universal H",
+  "normalized_PDF_text_equal_after_two_substitutions": true,
+  "note": "The initial nonprinting V1 provenance comment is preserved to keep the two substitutions exact. Filename and byte identity distinguish V2."
+}

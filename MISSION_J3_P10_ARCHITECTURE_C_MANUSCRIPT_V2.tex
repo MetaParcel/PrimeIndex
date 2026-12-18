@@ -1,0 +1,672 @@
+% Mission J3 | P10 | Architecture C | manuscript V1, 17 December 2026.
+% With the supplied .bib alongside this file run pdfLaTeX, BibTeX on the
+% manuscript stem, then pdfLaTeX twice. No data files or shell escape needed.
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\renewcommand{\ttdefault}{lmtt}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{mathpazo,microtype,booktabs,xcolor,fancyhdr}
+\usepackage[letterpaper,textwidth=6.23in,textheight=9.00in,top=1in,headheight=15pt,headsep=16pt,footskip=28pt]{geometry}
+\usepackage{titlesec}
+\definecolor{ink}{HTML}{142F45}
+\definecolor{sea}{HTML}{06625F}
+\usepackage[colorlinks,linkcolor=sea,citecolor=sea,urlcolor=sea,
+ pdftitle={Simultaneous multiplicities of prime multiplicative orders under Schinzel's Hypothesis H},
+ pdfsubject={Conditional theorem for compatible finite sets of positive bases},
+ pdfauthor={Mission J3, review manuscript}]{hyperref}
+\pdftrailerid{}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\footnotesize\color{ink}\textsc{Simultaneous multiplicities of prime orders}}
+\fancyhead[R]{\footnotesize\color{sea}Hypothesis H}
+\fancyfoot[L]{\footnotesize\color{ink}Review manuscript \enspace $\cdot$ \enspace 17 December 2026}
+\fancyfoot[R]{\small\color{ink}\thepage}
+\renewcommand\headrulewidth{0.35pt}
+\fancypagestyle{opening}{\fancyhead{}\renewcommand\headrulewidth{0pt}}
+\titleformat{\section}{\large\bfseries\color{ink}}{\thesection.}{.6em}{}
+\titlespacing*{\section}{0pt}{12pt plus 2pt}{6pt}
+\titleformat{\subsection}{\normalsize\bfseries\color{sea}}{\thesubsection}{.6em}{}
+\titlespacing*{\subsection}{0pt}{9pt}{4pt}
+\setlength{\parindent}{1.2em}
+\setlength{\emergencystretch}{1em}
+\linespread{1.125}
+\setlength{\parskip}{1.5pt plus .5pt}
+\raggedbottom
+\newtheorem*{main}{Theorem A}
+\newtheorem{lemma}{Lemma}[section]
+\newtheorem{prop}[lemma]{Proposition}
+\newtheorem{cor}[lemma]{Corollary}
+\newtheorem*{lemz}{Lemma Z}
+\theoremstyle{definition}
+\newtheorem*{hyp}{Schinzel's Hypothesis H}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\F}{\mathbb F}
+\newcommand{\leg}[2]{\left(\frac{#1}{#2}\right)}
+\newcommand{\DOI}[1]{\href{https://doi.org/#1}{doi~\texttt{#1}}}
+\newcommand{\arxiv}[1]{\href{https://arxiv.org/abs/#1}{arXiv~\texttt{#1}}}
+\DeclareMathOperator{\ord}{ord}
+\DeclareMathOperator{\lcm}{lcm}
+\DeclareMathOperator{\rad}{rad}
+\newcommand{\subhead}[1]{\par\smallskip\noindent\textbf{\color{sea}#1.}\enspace}
+\begin{document}
+\thispagestyle{opening}
+\noindent{\color{sea}\footnotesize\textsc{Number theory}\hfill\textsc{Conditional result}}
+\par\vspace{5pt}\hrule height .5pt
+\vspace{15pt}
+{\centering\LARGE\bfseries\color{ink}
+Simultaneous multiplicities of prime\\[3pt]
+multiplicative orders under Schinzel's\\[3pt]
+Hypothesis H\par}
+\vspace{13pt}
+\begingroup\small\leftskip=1.6em\rightskip=1.6em
+\noindent\textbf{Abstract.}
+Assume Schinzel's Hypothesis H. Let $B$ be a nonempty finite set of integers
+at least two, all of the same parity and either all divisible by three or all
+prime to three. Given positive integers $k_b$, there are infinitely many
+primes $p$ for which each $b\in B$ has order exactly $p$ modulo at least
+$k_b$ distinct primes. The local construction is unconditional. It uses
+positive exponents in the zero residue class to impose quadratic characters
+simultaneously. A linear application of H then selects prime multipliers.
+These determine a second family of polynomials to which H applies.
+For $B=\{2\}$ the conclusion concerns the number of distinct prime factors
+of Mersenne numbers of prime exponent.\par
+\endgroup
+\section{Introduction}
+Fix an integer $b\ge2$. At a prime $q\nmid b$, let $\ord_q(b)$ be the least
+positive $d$ with $b^d\equiv1\pmod q$. We study the size of a fibre of this map,
+\[
+ E_b(d)=\#\{q\text{ prime}:q\nmid b,\ \ord_q(b)=d\}\qquad(d\ge1).
+\]
+Each fibre is finite, since all its members divide $b^d-1$. How large can
+several such fibres be at the \emph{same prime} $d=p$? The distinction
+between the two primes matters. Our index $p$, also called the conductor here, is common to all bases.
+The witness primes $q$ may vary with the base.
+
+\begin{main}[conditional simultaneous multiplicity]
+Assume Hypothesis H. For every nonempty finite $B\subset\Z_{\ge2}$ of
+one parity with either $3\mid b$ for all $b\in B$ or $3\nmid b$ for all
+$b\in B$, and for every $(k_b)_{b\in B}\in\Z_{\ge1}^{B}$, there are
+infinitely many distinct primes $p$ satisfying
+\begin{equation}\label{goal}
+                   E_b(p)\ge k_b\qquad(b\in B).
+\end{equation}
+\end{main}
+
+Call such a set \emph{compatible}. The order of choice in the theorem
+allows the primes to depend on the entire vector. For fixed $B$ one could
+ask for a single common lower bound and take the maximum of the $k_b$.
+Keeping the vector visible lets us assign one polynomial to each requested
+witness, including when two bases are powers of the same integer.
+
+\newpage
+\subhead{Earlier order problems}
+Schinzel and W\'ojcik \cite{SW} proved that two rationals other than
+$0,\pm1$ have equal orders at infinitely many prime moduli.
+Pappalardi and Susa \cite{PS} studied densities for tuples, and
+J\"arviniemi \cite[Cor.~1.2 of the preprint]{Jar} obtained positive density for
+tuples of positive rationals, each different from 1 under the generalized Riemann hypothesis.
+For comparisons of orders and extensions to other fields see
+Just and Pollack \cite{JP} and Pollack \cite{PV,PN}. Simultaneous primitive
+roots \cite{AP} and the conditional equal-order constructions of
+Fouad \cite[Chs.~4--5]{Fouad} and Anwar \cite{Anwar} concern one varying
+modulus. Its common order need not be prime.
+
+\subhead{The prime-index precedent}
+Write $\Phi_p(b)=1+b+\cdots+b^{p-1}$. W\'ojcik's work on Lehmer
+numbers \cite{W3,W} comes closer. For any fixed finite list of positive bases
+$b\ge2$, take $(\alpha,\beta)=(b,1)$ in \cite[Thm.~2]{W}.
+Here $(\alpha+\beta)^2=(b+1)^2$, $\alpha\beta=b$ and the ratios generate
+a torsion-free group in $\Q_{>0}$. At odd prime indices the Lehmer values
+are precisely $\Phi_p(b)$. The proof, using the ideal-class construction
+of \cite[Lemma~5]{WA}, gives under H a fixed positive integer $h$ and
+infinitely many primes $p$ with a \emph{common} prime divisor $q=hp+1$
+of all these values \cite[pp.~45--46, (5)--(6)]{W}.
+
+For each fixed $b$, Stewart's large-factor theorem
+\cite[Thm.~1, (7) in the preprint]{Stewart} gives
+$P^+(\Phi_p(b))/p\to\infty$ as $p\to\infty$, where $P^+$ denotes
+the largest prime factor. Indeed $(b+1)^2$ and $b$ are nonzero integers
+and $b/1$ is not a root of unity. Thus for all large $p$ in the same
+sequence each base has a second prime factor exceeding $hp+1$.
+Both exceed $p$ and have order $p$ by Lemma~\ref{floor} below. Finiteness of the list
+allows one threshold. This two-witness deduction combines the two
+papers. Mere compositeness would allow a prime power.
+
+The question in \eqref{goal} is how to prescribe arbitrarily many
+distinct witnesses. Our construction makes $q_i-1=2\ell_i p$ and
+forces the order to divide both $\ell_i p$ and $2m_i p$, with
+$\gcd(\ell_i,2m_i)=1$. Choosing the $\ell_i$ will be the first use of H.
+
+\section{Definitions and preliminary results}
+Let $\omega(N)$ count distinct prime divisors of a positive integer $N$.
+Write $\mathbf1_C$ for the indicator of a condition $C$.
+
+\begin{lemma}\label{floor}
+For every $b\ge2$ and prime $p$,
+$E_b(p)=\omega(\Phi_p(b))-\mathbf1_{p\mid b-1}$.
+For every odd prime $p$ this count is at least one.
+\end{lemma}
+\begin{proof}
+A prime dividing the sum is prime to $b$ and its order divides $p$.
+Order one forces $b\equiv1$ there, so the sum reduces to $p$ and the
+prime must be $p$. Conversely $p\mid b-1$ gives this exception. Every
+prime of order $p$ divides the sum by cancellation of $b-1$.
+For odd $p\mid b-1$, expand the sum at $b=1$. Its constant is $p$,
+its linear coefficient is $\binom p2$, and remaining terms are multiples
+of $(b-1)^2$. Hence $\Phi_p(b)\equiv p\pmod{p^2}$. Since $\Phi_p(b)>p$,
+a different factor exists. In the absence of an exception any prime
+factor works.
+\end{proof}
+
+\newpage
+\subhead{The prime-value hypothesis}
+A finite nonempty family $\mathcal F$ of pairwise nonassociate
+polynomials in $\Z[t]$ is \emph{admissible} here if each is nonconstant,
+irreducible in $\Z[t]$ and has positive leading coefficient, and
+\begin{equation}\label{adm}
+  \text{for every prime }r\text{ there exists }a\in\Z
+  \text{ with }\quad\prod_{f\in\mathcal F} f(a)\not\equiv0\pmod r .
+\end{equation}
+The same residue $a$ must work for all the forms at that prime. In
+particular \eqref{adm} rules out any prime dividing all coefficients of
+even one form.
+
+\begin{hyp}[{\cite{SS,Err}, cf.~\cite[p.~43]{W}}]
+For every fixed admissible family $\mathcal F$, infinitely many positive
+integers $t$ make $f(t)$ prime for every $f\in\mathcal F$.
+\end{hyp}
+Write $H(\mathcal F)$ for this conclusion for one family.
+The conjecture includes its restriction to linear polynomials.
+All uses below are pointwise. We use the Chinese remainder theorem (CRT),
+Fermat's little theorem, Euler's criterion, quadratic reciprocity with
+its supplementary laws, and Gauss's lemma in their usual forms.
+
+\section{Simultaneous local construction}
+Fix a compatible $B$ and put $s=|B|$. Let $R$ be the set of odd primes
+dividing $\prod_{b\in B}b$, and $\rho=\prod_{r\in R}r$, with empty products
+equal to one. Define
+\[
+ S_0=\{r\text{ prime}:5\le r\le s+2,\ r\notin R\},\quad
+ Q_0=\lcm\big(\{2\}\cup\{r-1:r\in R\cup S_0\}\big).
+\]
+We seek residues for an integer $n$ so that $n-b^{\mu_b}$ can later be prime.
+At every $r\in R$ we also prescribe the future index $p$ modulo $r$.
+This second residue, denoted $\pi_r$, controls $1+2(n-b^{\mu_b})p$.
+At 2 put $\pi_2=3\bmod4$.
+
+\subhead{Two different sets of prime factors}
+Write $v_r(b)$ for the exponent of $r$ in $b$. The squarefree part
+$b_0$ and the radical are
+\[
+ b_0=\prod_{v_r(b)\ {\rm odd}}r=2^{\epsilon_b}b_1,\qquad
+ \epsilon_b=v_2(b)\bmod2,\qquad \rad(b)=\prod_{r\mid b}r .
+\]
+Here and below products over divisors denoted $r$ are over primes.
+Thus $b/b_0$ is a square and $b_1$ is odd. For $b=45$ we have
+$b_0=5$ and $\rad(b)=15$. Modulo 3 one must still avoid zero in
+every polynomial, although 3 contributes no sign to the character of 45.
+
+For odd positive $d$ write $\chi(d)=(-1)^{(d-1)/2}$.
+For odd prime $r$ use the Legendre symbol $(a/r)$, and for any odd $y$
+write $(2/y)=(-1)^{(y^2-1)/8}$. In particular $\chi$ is multiplicative.
+We now specify all local data using $B$ alone.
+
+\newpage
+\begin{lemz}[zero exponent class]
+Take $\mu_b=\mu=Q_0$ if $Q_0\ge3$ and $\mu=4$ otherwise.
+There are simultaneous residues $n\equiv\nu_r$ at the places below
+and parameters $\pi_r$ for $r\in R$ with the following properties.
+The differences $c_{b,r}=\nu_r-b^\mu$ are units at every indicated
+place, for all $b$. At $r\in S_0$, $\nu_r$ avoids $0,1$ and every
+$b^\mu$. At every $r\in R$, $\nu_r,\pi_r$ and
+$1+2c_{b,r}\pi_r$ are nonzero for every $b$. Moreover, writing
+$s_2=(2/(1+2\nu_8\pi_2))$, one has
+\begin{equation}\label{sign}
+ s_2^{\epsilon_b}\chi(b_1)
+       \prod_{r\mid b_1}\leg{1+2c_{b,r}\pi_r}{r}=1
+       \qquad(b\in B).
+\end{equation}
+\end{lemz}
+\noindent
+The first column of Table~\ref{loc} gives the modulus. Entries in the
+last two columns give $1+2c_{b,r}\pi_r$ in the two cases when required.
+All fractions at an odd prime are field operations.
+\begin{table}[ht]
+\centering
+\small\renewcommand{\arraystretch}{1.24}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lcccc@{}}
+\toprule
+Place & $\nu_r$ & parameter & $r\mid b$ & $r\nmid b$\\
+\midrule
+$8$, even bases & $1$ & $\pi_2=3$ & --- & ---\\
+$8$, odd bases & $2$ & $\pi_2=3$ & --- & ---\\
+$3\notin R$ & $2$ & --- & --- & ---\\
+$3\in R$ & $1$ & $2$ & $2$ & impossible\\
+$r\in S_0$ & $2$ & --- & --- & ---\\
+$5\in R$ & $3$ & $3$ & $4$ & $3$\\
+$r\in R,\ r\ge7$ & $2$ & $(4\chi(r)-1)/4$ & $4\chi(r)$ & $(1+4\chi(r))/2$\\
+\bottomrule
+\end{tabular*}
+\caption{Residues for the negative shifts $-b^\mu$ before choosing targets.}
+\label{loc}
+\end{table}
+
+\begin{proof}
+The exponent is positive, even, at least four and divisible by $Q_0$.
+At the listed odd primes $b^\mu$ is zero on nonunits and one on units.
+At 8 it is zero for even bases and one for odd bases. Thus the
+differences are $1\bmod8$ and are units at all odd places by the table.
+At 3 the two alternatives exhaust the possibilities by compatibility.
+The auxiliary forbidden set at $r\in S_0$ reduces to $\{0,1\}$.
+The moduli are pairwise coprime, so CRT supplies the joint class.
+
+At 3 the factor is $5\equiv2$, of symbol $-1$. At 5 the two possible
+values are $19\equiv4$ and $13\equiv3$, with the first a square.
+At $r\ge7$ write $w=4\chi(r)$. Then $w\ne0,\pm1$ in $\F_r$ since
+only primes dividing $4,3,5$ could interfere. This proves all required
+nonvanishing, including that of $\pi_r$. For $r\mid b$ the symbol is
+$(w/r)=\chi(r)$, also the answer at 3 and 5 by the calculations above.
+
+The odd symbols multiply to $\chi(b_1)$. At 8 the formal argument
+$1+2\nu_8\pi_2$ is $7$ for even bases and $5$ for odd bases, modulo 8.
+In the latter case $\epsilon_b=0$, hence always $s_2^{\epsilon_b}=1$.
+The remaining product in \eqref{sign} is $\chi(b_1)^2=1$.
+\end{proof}
+
+\newpage
+\section{Arbitrary multiplicity vectors}
+Fix the data just constructed. Now prescribe the positive integers $k_b$.
+Label the $K=\sum_b k_b$ requests by $i=1,\dots,K$ and assign to them
+bases $b_i$ so that $b$ occurs $k_b$ times. Put
+\[
+\begin{split}
+ S&=\{r\text{ prime}:5\le r\le K+1,\ r\notin R\},\\
+ Q&=\lcm\big(\{2\}\cup\{r-1:r\in R\cup S\}\big),
+ \qquad D=\lcm(Q_0,Q).
+\end{split}
+\]
+
+\begin{lemma}[lifting]\label{lift}
+One can extend the active local data to $S$, preserving the conclusions
+of Lemma Z at $8,3,R$ and the required exclusions at $S$, for every
+choice $m_i\in\mu+D\Z_{\ge0}$ in place of $\mu$ at label $i$.
+\end{lemma}
+\begin{proof}
+Keep every residue on $S_0\cap S$. If $K=s$, only the possible prime
+$s+2$ drops out. If $K=s+1$, the sets agree. Any new prime
+$r\in S\setminus S_0$ is greater than $s+2$. We may choose
+\[
+ \nu_r\notin\{0,1\}\cup\{b^\mu:b\in B\}\pmod r
+\]
+because the right side has at most $s+2$ residues. This count uses the
+number of bases, even when the number of requests exceeds $r$.
+At each active odd prime, a unit base has $b_i^{m_i}=b_i^\mu$ in
+$\F_r$ since $r-1\mid D$, and a nonunit still gives zero. The
+power modulo 8 is unchanged by parity and size. The auxiliary primes require no character parameters. Thus the
+parameters on $R$ and the sign identity survive. At new primes the value of
+$b^\mu$ need not be one.
+\end{proof}
+
+\begin{lemma}[distinct shifts]\label{shift}
+The exponents can be chosen in these progressions so that the integers
+$d_i=b_i^{m_i}$ are pairwise distinct. Every permitted prefix with
+distinct powers can be completed.
+\end{lemma}
+\begin{proof}
+For the next label, $b_i^m$ is strictly increasing and unbounded along
+its progression. Each earlier power excludes at most one exponent.
+Choose a power larger than the entire prefix and continue. In particular
+there are no repeated exponents for one base. This argument needs no
+multiplicative independence.
+\end{proof}
+
+\subhead{The fixed linear family}
+Let $n_0$ be the least positive CRT representative of the active
+residues and define
+\begin{equation}\label{linear}
+ M=24\,\prod_{\substack{r\in R\\r\ge5}} r\,
+       \prod_{r\in S}r,\qquad n(u)=n_0+Mu,\qquad
+ G_i(u)=n(u)-d_i .
+\end{equation}
+Only the $K$ polynomials $G_i$ will be required to be prime.
+There is no primality condition on $n(u)$.
+
+\newpage
+\section{Prime multipliers and the nonlinear family}
+\subsection{The first application of H}
+\begin{prop}\label{linearprime}
+The family $G_1,\ldots,G_K$ of \eqref{linear} is admissible.
+Assuming its linear instance of H, choose a positive $u$ for which
+\[
+ n=n(u)>2\max_i d_i+1,\qquad \ell_i=G_i(u)\text{ is prime for every }i .
+\]
+The $\ell_i$ are distinct, are $1\bmod8$, exceed both $\max B$ and $m_i$,
+and satisfy $\ell_i>n/2$. Also $(n,\rho)=1$ and each odd prime factor
+of $n$ exceeds $K+1$.
+\end{prop}
+\begin{proof}
+At a prime dividing $M$, no $G_i$ vanishes at any argument by the local
+construction and lifting. Otherwise the prime exceeds $K+1$, and each
+form removes one residue. This proves \eqref{adm}. It implies primitivity,
+so the distinct linear polynomials with leading coefficient $M>0$ are
+irreducible and pairwise nonassociate. H gives unboundedly many positive
+arguments, allowing the size condition.
+
+Put $U=\max_i d_i$. Now $\ell_i=n-d_i>n/2>U$, and
+$U\ge\max B$ because every base occurs. Also $d_i\ge2^{m_i}>m_i$.
+Distinctness and the residue at 8 follow from the shifts and the table.
+No odd base prime divides $n$, and every other odd
+prime up to $K+1$ is excluded from dividing $n$ by the residue at 3
+or at $S$.
+\end{proof}
+For completeness, $\ell_i\nmid n(n-1)$ since $n\equiv d_i\pmod{\ell_i}$
+and $1<d_i<\ell_i$. If $r$ is an odd prime dividing $n(n-1)$, then
+$\ell_i\mid r-1$ would give $2\ell_i\mid r-1<n$, an impossibility.
+Also no odd prime outside $R$ up to $K+1$ divides $n-1$, by the exclusions
+at 3 and $S$. Only the safeguards for $n$ will be needed below.
+
+\subsection{Fixing the coefficients}
+Fix this one choice of $u,n,\ell_1,\dots,\ell_K$ for the rest of the proof.
+All subsequent algebra applies to any such tuple. Set $L=\prod_i\ell_i$.
+For each $i$, let $e_i$ be the least positive integer satisfying
+\[
+ e_i\equiv-1\pmod{\ell_i},\qquad e_i\equiv0\pmod{L/\ell_i},
+ \qquad A=\prod_{j=1}^K\ell_j^{e_j}.
+\]
+A congruence modulo 1 is vacuous. The factors $\ell_i$ of $L$ are distinct,
+so CRT applies, and
+\begin{equation}\label{root}
+ \ell_i A=w_i^{\ell_i},\qquad
+ w_i=\ell_i^{(1+e_i)/\ell_i}\prod_{j\ne i}\ell_j^{e_j/\ell_i}\in\Z_{>0}.
+\end{equation}
+Indeed each exponent in $w_i$ is integral by the congruences for the
+corresponding $e_j$. This identity will give one of the two order bounds.
+
+\newpage
+\subsection{A power congruence and the integral polynomials}
+Write $n=2^v n_o$ with $n_o$ odd. Choose integer representatives of the
+$\pi_r$ and use $\pi_2=3$. We require
+\begin{equation}\label{crt}
+ A x_0^L\equiv
+ \begin{cases}
+  1 &\pmod {n_o},\\
+  1+2n\pi_2 &\pmod {2^{v+3}},\\
+  1+2n\pi_r &\pmod r\quad(r\in R).
+ \end{cases}
+\end{equation}
+\begin{lemma}\label{power}
+There is exactly one solution class to \eqref{crt} modulo $8n\rho$.
+Its elements are units modulo $8n\rho$.
+\end{lemma}
+\begin{proof}
+The indicated moduli are pairwise coprime. All right sides are units.
+Indeed for $r\in R$ choose a base divisible by $r$, so that $n$ reduces
+to the corresponding difference $c_{b,r}$. Lemma Z gives the assertion
+for that row. Also $A$ is a unit at all the moduli by
+Proposition~\ref{linearprime} and $\ell_i\nmid n$.
+
+On the units modulo $2^{v+3}$, raising to $L$ is bijective since $L$ is odd.
+At $r\in R$ each $\ell_i>r$ and thus $\gcd(L,r-1)=1$.
+For $r^a\parallel n_o$, no $\ell_i$ divides $r^{a-1}(r-1)$ by the
+safeguards just proved. In each case the power map is inverted by an
+exponent inverse to $L$ modulo the group order. Apply this after division
+by $A$, then combine the unique classes by CRT.
+\end{proof}
+
+Take the least positive representative $x_0$ and set
+\begin{equation}\label{forms}
+ \begin{aligned}
+ N&=128n\rho,\qquad X=x_0+Nt,\\
+ F_0(t)&=\frac{AX^L-1}{2n},\qquad
+ F_i(t)=2\ell_i F_0(t)+1\quad(1\le i\le K).
+ \end{aligned}
+\end{equation}
+The step $N$ is a convenient multiple of the solution modulus.
+In particular \eqref{crt} holds with $X$ for every integer $t$.
+The first two rows make $2n\mid Ax_0^L-1$. All positive-degree
+coefficients of $AX^L-1$ contain $N$, proving integrality coefficient
+by coefficient. More explicitly, for $1\le j\le L$ the coefficient of
+$t^j$ in $F_0$ is
+\[
+ 64\rho A\binom Lj x_0^{L-j}N^{j-1}.
+\]
+This expression will also be useful at primes dividing $n$.
+Substituting $\ell_i=n-d_i$ gives
+\begin{equation}\label{ident}
+ nF_i=\ell_i AX^L+d_i,\qquad
+ F_0\equiv3\pmod4,\qquad F_0\equiv\pi_r\pmod r\quad(r\in R).
+\end{equation}
+Indeed $2^{v+3}\mid 2n(F_0-\pi_2)$ leaves $4\mid F_0-\pi_2$,
+and $2n$ is a unit at $R$. The forms have degree $L$ with positive,
+pairwise distinct leading coefficients in the ratios $1,2\ell_1,\dots,2\ell_K$.
+Also $F_0$ increases strictly for $t\ge0$, since $x_0,N,A>0$.
+
+\newpage
+\subsection{Irreducibility and local admissibility}
+\begin{lemma}[binomial test]\label{bin}
+Let $L$ be a product of distinct primes. Suppose $\beta\in\Q^\times$
+and for each prime $\ell\mid L$ there is a prime $r$ with
+$\ell\nmid v_r(\beta)$. Then $Y^L-\beta$ is irreducible over $\Q$.
+\end{lemma}
+\begin{proof}
+Use $v_r(a/c)=v_r(a)-v_r(c)$ on nonzero rational numbers.
+For a monic rational factor of positive degree $h$, the product $z$ of
+its roots, counted with multiplicity, is rational and nonzero by the
+constant coefficient. Hence $z^L=\beta^h$ and
+$L v_r(z)=h v_r(\beta)$. For each $\ell\mid L$ the specified valuation
+forces $\ell\mid h$. Squarefreeness gives $L\mid h$, so $h=L$.
+\end{proof}
+
+\begin{prop}\label{nonlin}
+The fixed family $\mathcal F=\{F_0,F_1,\ldots,F_K\}$ is admissible.
+\end{prop}
+\begin{proof}
+Up to nonzero rational scalars and the invertible affine substitution
+$Y=X$, the binomial parameters from \eqref{forms}--\eqref{ident} are
+\[
+           \beta_0=1/A,\qquad \beta_i=-d_i/(\ell_i A)\quad (i\ge1).
+\]
+For $\beta_0$ use the valuation $-e_j\equiv1\bmod\ell_j$ at every
+$\ell_j$. For $\beta_i$ the same valuation works when $j\ne i$, since
+$\ell_j>b_i$. At $j=i$ the denominator exponent is divisible by
+$\ell_i$, so switch to any prime $r\mid b_i$. Then
+$v_r(\beta_i)=m_i v_r(b_i)$ is prime to $\ell_i$ because both factors
+are positive and smaller than $\ell_i$. Indeed
+$v_r(b_i)\le\log_2 b_i<b_i<\ell_i$, even if $b_i$ is a high power.
+Lemma~\ref{bin} proves rational
+irreducibility, including for perfect-power bases.
+
+It remains to check \eqref{adm} for the product. At 2 all values are
+odd. At $r\in R$, \eqref{ident} gives $\pi_r$ and
+$1+2c_{b_i,r}\pi_r$ modulo $r$, all nonzero by Lemmas Z and~\ref{lift}.
+
+For an odd prime $r\mid n$, reduce the coefficients \emph{after} dividing
+by $2n$. For $j\ge2$ the factor $N^j/(2n)=64\rho N^{j-1}$ vanishes
+modulo $r$. Thus
+\[
+ F_0(t)\equiv F_0(0)+64\rho ALx_0^{L-1}t\pmod r .
+\]
+The slope is a unit since $(n,\rho)=1$, no $\ell_i$ divides $n$, and
+$x_0$ is a unit. As $F_0$ ranges over $\F_r$, avoid $0$ and the
+$K$ values $-(2\ell_i)^{-1}$. This is possible because $r>K+1$.
+
+For every remaining prime, $N$ is invertible. Take $t$ with $X=0\bmod r$.
+Now $2nF_0\equiv-1$ and $nF_i\equiv d_i\ne0$ since $r$ divides no base.
+This case includes primes dividing $AL$. The product test proves
+primitivity of every form. Gauss's lemma and the leading coefficients in
+\eqref{forms} finish the proof.
+\end{proof}
+
+\newpage
+\section{Exact-order return}
+The next step is a statement about values, without any assertion that
+such values occur. This separation lets us check the second appeal to H
+only after the return from polynomial values to multiplicative orders
+has been proved.
+
+\begin{lemma}[quadratic characters]\label{qr}
+For the fixed tuple in \eqref{forms}, fix an integer $t\ge1$ with $p=F_0(t)$ positive. Whenever $q_i=F_i(t)$ is prime, $q_i>b_i$ and
+$\leg{b_i}{q_i}=1$.
+\end{lemma}
+\begin{proof}
+We have $q_i=2\ell_i p+1>b_i$. Since $\ell_i\equiv1\pmod8$ and
+$p\equiv3\pmod4$, we have $q_i\equiv7\pmod8$. Thus $(2/q_i)=1$.
+This uses the actual multiplier in the residue of $q_i$. For odd
+bases the formal symbol at 2 in Lemma Z had a different argument,
+but its exponent was zero.
+
+For an odd prime $r\mid b_i$, the shift vanishes modulo $r$.
+Consequently $\ell_i\equiv n\equiv\nu_r$ and
+$q_i\equiv1+2\nu_r\pi_r\pmod r$. The dividing-base column of the
+table has symbol $\chi(r)$. Since $q_i\equiv3\pmod4$, reciprocity
+gives
+\[
+              \leg r{q_i}=\chi(r)\leg{q_i}r=\chi(r)^2=1.
+\]
+Multiplying with the indicated multiplicities gives the result.
+\end{proof}
+
+\begin{prop}[exact order]\label{return}
+For every integer $t\ge1$ for which $p=F_0(t)$ and $q_i=F_i(t)$
+are both prime, we have $\ord_{q_i}(b_i)=p$.
+\end{prop}
+\begin{proof}
+Write $g=\ord_{q_i}(b_i)$. Euler's criterion and
+Lemma~\ref{qr} give $g\mid(q_i-1)/2=\ell_i p$.
+For the second bound, reduce \eqref{ident} modulo $q_i$ and use
+\eqref{root}. Since $\ell_i$ is odd,
+\[
+ b_i^{m_i}=d_i\equiv-\ell_i A X^L
+          =\bigl(-w_i X^{L/\ell_i}\bigr)^{\ell_i}\pmod {q_i}.
+\]
+The quantity in parentheses is nonzero in the field, as $q_i\nmid b_i$.
+Raising to $2p$ and applying Fermat gives $b_i^{2m_i p}\equiv1$.
+It follows that
+\[
+ g\mid\gcd(\ell_i p,2m_i p)=p\gcd(\ell_i,2m_i)=p,
+\]
+since $\ell_i$ is an odd prime exceeding $m_i$. Finally
+$1<b_i<q_i$ rules out $g=1$. Primality of $p$ now gives $g=p$.
+\end{proof}
+In particular the calculation needs no independence assumption between
+the bases, and no exception for a denominator in a specialized
+algebraic number. It takes place entirely in the prime field.
+
+\newpage
+\section{Main theorem and corollaries}
+\begin{proof}[Proof of Theorem A]
+For the given $B$ take Lemma Z's data, then lift to the requested vector
+and choose distinct powers by Lemmas~\ref{lift} and~\ref{shift}.
+Apply the linear restriction of H as in Proposition~\ref{linearprime}.
+Fix one sufficiently large successful $u$. It determines $n$ and all
+$\ell_i$, and hence $L,A,x_0$ and the family in \eqref{forms}.
+
+By Proposition~\ref{nonlin} we can now apply $H(\mathcal F)$ to this
+fixed family. At infinitely many positive integers $t$, the values
+$p=F_0(t)$ and $q_i=F_i(t)$ are all prime. At each such $t$,
+Proposition~\ref{return} gives the assigned order for every label.
+For $i\ne j$, $q_i-q_j=2p(\ell_i-\ell_j)\ne0$. Counting the $k_b$
+labels for $b$ proves \eqref{goal} simultaneously. Strict increase of
+$F_0$ gives infinitely many distinct $p$.
+\end{proof}
+
+\begin{cor}[compatible pairs]\label{pair}
+Assume H. Let $a,b\ge2$ be integers of the same parity with
+$3\mid a$ if and only if $3\mid b$. For any integers $j,k\ge1$ there are infinitely
+many primes $p$ with $E_a(p)\ge j$ and $E_b(p)\ge k$.
+\end{cor}
+\begin{proof}
+Apply Theorem A to $\{a,b\}$, using $\max(j,k)$ if $a=b$.
+\end{proof}
+
+\begin{cor}[singleton and arbitrary fixed positive base]\label{single}
+Assume H. For all integers $b\ge2$ and $k\ge1$ there are
+infinitely many primes $p$ with $E_b(p)\ge k$.
+In particular,
+\[
+                 \limsup_{\substack{p\to\infty\\p\ {\rm prime}}}E_b(p)=\infty .
+\]
+\end{cor}
+\begin{proof}
+Every singleton is compatible. For each fixed threshold the infinite
+set of primes supplied by Theorem A is unbounded.
+\end{proof}
+
+\begin{cor}[base two]\label{two}
+Assume H. For each integer $k\ge1$, infinitely many odd primes $p$ satisfy
+$\omega(2^p-1)=E_2(p)\ge k$. In particular
+$\limsup_{d\to\infty}E_2(d)=\sup_{d\ge1}E_2(d)=\infty$.
+\end{cor}
+\begin{proof}
+Use Corollary~\ref{single} at $b=2$, omit $p=2$, and apply
+Lemma~\ref{floor} with $b-1=1$. Prime indices alone give the limsup
+over all positive integers.
+\end{proof}
+
+\subhead{Attribution}
+The proof combines the Design J construction with Lemma Z in the
+Mission J3 project. The compatible-pair theorem, the fixed-base theorem F
+and the original base-two result P10 were obtained separately there.
+The corollaries recover their counting conclusions. Their proofs here
+are independent of the earlier proofs and make no separate priority
+claim for these special cases.
+
+\newpage
+\section{Scope and limitations}
+\subhead{Dependence of the two applications}
+The first family has $K$ members and the second $K+1$. There is no
+particular second family until a successful $u$ is chosen. Even its
+degree $L$ depends on $u$. For a tuple satisfying the local data and bounds
+used in \S5.1, the argument from \eqref{root} onward
+requires only the corresponding nonlinear instance of H. The general
+proof uses universal H in sequence. When $K=1$, Dirichlet's theorem
+already supplies the linear prime values.
+
+\subhead{Compatibility}
+A common parity makes every difference $n-b_i^{m_i}$ odd for the same
+choice of $n$. At 3 we need both $n$ and those differences to avoid
+zero, as well as the character requirements when 3 divides a base.
+The table treats the two uniform cases. These are sufficient conditions
+for this construction. They do not establish an obstruction to other
+methods. Indeed Lemma~\ref{floor} treats the all-ones vector for
+every finite set of positive bases at least two, without H.
+
+\subhead{What is counted}
+The proof assigns distinct primes to all labels. It does not require
+that one prime witness every base, or that the complete fibres for
+different bases be disjoint. For instance, for $b=c^h$, $c\ge2$,
+$h\ge1$ and $p\nmid h$, every order-$p$ witness for $c$ works for $b$
+because powering changes an order $g$ to $g/\gcd(g,h)$. This follows
+from $g\mid hj$ being equivalent to $g/\gcd(g,h)\mid j$.
+Common-root examples can therefore inherit counts from a single base.
+
+\subhead{Quantifiers}
+Each fibre is finite, so one fixed $p$ cannot serve all targets.
+The proof gives no onset bound, density, rate, or assertion about all
+sufficiently large primes. It addresses positive bases and prime indices
+only. The general unboundedness assertion remains conditional.
+
+\section*{Appendix. A collision in the linear construction}
+Take $B=\{5,625\}$ and three labels for each base. Here $R=\{5\}$,
+$S_0=\varnothing$, $Q_0=\mu=4$, $K=6$, $S=\{7\}$ and $Q=D=12$.
+As $5^4\equiv625^4\equiv2\pmod7$, we may take $\nu_7=3$.
+The conditions modulo $8,3,5,7$ are respectively $2,2,3,3$.
+They give $n_0=458$ and $M=840$. At 5 the parameter $\pi_5=3$
+makes the dividing-base entry $4$ for both bases, even though 625 is
+a square and has no sign to impose.
+
+Choose $4,16,28$ for base 5. Starting the second list at 4 would
+repeat $5^{16}=625^4$. Instead take $16,28,40$ for 625, giving
+exponents $64,112,160$ when rewritten to base 5. The six powers are
+distinct. The six differences from $458+840u$ reduce to $1,1,3,1$
+at $8,3,5,7$, respectively. All remaining primes exceed seven. This checks
+the linear admissibility directly, without asserting a prime hit.
+
+\newpage
+\begingroup
+\renewcommand{\baselinestretch}{1.07}\small
+\raggedright
+\bibliographystyle{unsrt}
+\bibliography{MISSION_J3_P10_ARCHITECTURE_C_REFERENCES_V1}
+\endgroup
+\end{document}

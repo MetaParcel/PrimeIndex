@@ -1,0 +1,512 @@
+{
+  "filename": "MISSION_J3_P10_ARCHITECTURE_C_V2_SOURCE_AND_AUTHORITY_BINDING_V1.json",
+  "transaction": "MISSION_J3_P10_ARCHITECTURE_C_NC1_NC2_EDITORIAL_CORRECTION_01",
+  "date_America_Los_Angeles": "2026-12-17",
+  "composition": "C-PDJ-Z2",
+  "priority": "HISTORICAL_PRIORITY_UNDETERMINED",
+  "directive": {
+    "filename": "Pasted text(20261217-221814).txt",
+    "bytes": 15759,
+    "sha256": "7592cda6b2b85958da278f514a17bf0fd619a35738442e2f6f940d093bbf5cf2"
+  },
+  "manuscript": [
+    {
+      "name": "MISSION_J3_P10_ARCHITECTURE_C_MANUSCRIPT_V1.tex",
+      "id": "17j9UH3sTV_614IWMs8eQVf4w4XWmslf3",
+      "bytes": 30186,
+      "sha256": "a80ae6d630ba8abebb5a047e2e274790a9fd8868a5a9c28bc827d08b915a2128",
+      "mime": "application/x-tex",
+      "parents": [
+        "1QAXxkah-b4vyDq8WarPKg4adwJhEIzNp"
+      ]
+    },
+    {
+      "name": "MISSION_J3_P10_ARCHITECTURE_C_MANUSCRIPT_V1.pdf",
+      "id": "17kRn6HM8v4V3X28Pkzncv5TJzPLL80n2",
+      "bytes": 204958,
+      "sha256": "e73a68d6449f9517804f66d6aac3c250b22908b4c93aff9679ca307e240c3a18",
+      "mime": "application/pdf",
+      "parents": [
+        "1QAXxkah-b4vyDq8WarPKg4adwJhEIzNp"
+      ]
+    },
+    {
+      "name": "MISSION_J3_P10_ARCHITECTURE_C_REFERENCES_V1.bib",
+      "id": "1U_-zt9dIYU_-deLXRrDvBn4Il0nTpu6V",
+      "bytes": 4359,
+      "sha256": "9afbd6515a4f6837f900b349b1526502b705e1f612b0c663477a5cd9cce2a076",
+      "mime": "text/x-bibtex",
+      "parents": [
+        "1QAXxkah-b4vyDq8WarPKg4adwJhEIzNp"
+      ]
+    },
+    {
+      "name": "MISSION_J3_P10_ARCHITECTURE_C_PROOF_CROSSWALK_V1.md",
+      "id": "1i3ccSxkfNdUHiaR9jiRIvhbW6e2pkD5S",
+      "bytes": 10455,
+      "sha256": "0d8b50fa90429d40482caaf49e46552251672b8056222214b8903fe6e2b74c79",
+      "mime": "text/markdown",
+      "parents": [
+        "1QAXxkah-b4vyDq8WarPKg4adwJhEIzNp"
+      ]
+    },
+    {
+      "name": "MISSION_J3_P10_ARCHITECTURE_C_PRIORITY_AND_ATTRIBUTION_V1.md",
+      "id": "14BwDbGr4tyjPKmzeHhD-I9b-pa2E7Qjl",
+      "bytes": 14335,
+      "sha256": "9611d596282dc0abf2db2d14e050f97810d4e2ec08fed4aaeafc78e1adb77ae1",
+      "mime": "text/markdown",
+      "parents": [
+        "1QAXxkah-b4vyDq8WarPKg4adwJhEIzNp"
+      ]
+    },
+    {
+      "name": "MISSION_J3_P10_ARCHITECTURE_C_MANUSCRIPT_READINESS_V1.json",
+      "id": "1jk92l5a9dxLk4nQKm9re0OKneNvhS9tu",
+      "bytes": 7531,
+      "sha256": "95c59ca8accaf208b16639118fb0bb26f37cfcd8d40154db14cb979b6b5a037b",
+      "mime": "application/json",
+      "parents": [
+        "1QAXxkah-b4vyDq8WarPKg4adwJhEIzNp"
+      ]
+    },
+    {
+      "name": "MISSION_J3_P10_ARCHITECTURE_C_PACKET_MANIFEST_V1.json",
+      "id": "1Bq3RNtvYqzCZF0ipTN4rcpnm-Vygc8jx",
+      "bytes": 37467,
+      "sha256": "50350809b1a1913883ce3612555518fdecb8c19be4cfdcc016ffc70981a46626",
+      "mime": "application/json",
+      "parents": [
+        "1QAXxkah-b4vyDq8WarPKg4adwJhEIzNp"
+      ]
+    }
+  ],
+  "adjudication": [
+    {
+      "name": "MISSION_J3_P10_ARCHITECTURE_C_INDEPENDENT_REVIEW_ADJUDICATION_REPORT_V1.md",
+      "id": "1kUO_RJ_bx2HM7jlML2khSPpoabZvhNkt",
+      "bytes": 13096,
+      "sha256": "4dcebbda086830e5223dfb48b75e36f101b36d76b95e203f1445c387973e8ecf",
+      "mime": "text/markdown",
+      "parents": [
+        "1vjAqL2XTV4Q0SFtLhBxpkCxUiJ356dZX"
+      ]
+    },
+    {
+      "name": "MISSION_J3_P10_ARCHITECTURE_C_CLAIM_BY_CLAIM_ADJUDICATION_REGISTER_V1.json",
+      "id": "14CvN0EkIoDeAg-EEdUpEyT-jnfpyzKJx",
+      "bytes": 65725,
+      "sha256": "5b6ecb2d32b4376db96327692092e8a356b1778d347c6436bc135cf22d33ffeb",
+      "mime": "application/json",
+      "parents": [
+        "1vjAqL2XTV4Q0SFtLhBxpkCxUiJ356dZX"
+      ]
+    },
+    {
+      "name": "MISSION_J3_P10_ARCHITECTURE_C_EDITORIAL_CORRECTION_AND_PRIORITY_DISPOSITION_V1.json",
+      "id": "1UYft9WHCSyUcAUPFH7twDS7XK9Cg4oRC",
+      "bytes": 5143,
+      "sha256": "05a89217703fa409ea54954922551a185739a039376c45039c088a9d15ac2d02",
+      "mime": "application/json",
+      "parents": [
+        "1vjAqL2XTV4Q0SFtLhBxpkCxUiJ356dZX"
+      ]
+    },
+    {
+      "name": "MISSION_J3_P10_ARCHITECTURE_C_ADJUDICATION_PACKET_MANIFEST_V1.json",
+      "id": "1DBSXWriYy5HXK0xubsvqoNn7DClIh8ec",
+      "bytes": 17932,
+      "sha256": "5d336502c18fb6cac39ec2d91d333244c15f2bd2bd3d82f511dc25aae7894ef4",
+      "mime": "application/json",
+      "parents": [
+        "1vjAqL2XTV4Q0SFtLhBxpkCxUiJ356dZX"
+      ]
+    },
+    {
+      "name": "MISSION_J3_P10_ARCHITECTURE_C_ADJUDICATION_DELIVERY_DIAGNOSTIC_AND_RECOVERY_V1.json",
+      "id": "1sTh6H1dsz168lb7ltpBSKhHB9Tsd8OrP",
+      "bytes": 5622,
+      "sha256": "014ca574da87b079ee3e572ba2150cca284b7f791d6ebda9c9075cbdb06f4fe3",
+      "mime": "application/json",
+      "parents": [
+        "1vjAqL2XTV4Q0SFtLhBxpkCxUiJ356dZX"
+      ]
+    }
+  ],
+  "adjudication_archive": {
+    "name": "MISSION_J3_P10_ARCHITECTURE_C_ADJUDICATION_DOWNLOAD_ALL_V1.zip",
+    "id": "1ehM91GI8wmNzB-eiFctrLytq-VZn8MQ6",
+    "bytes": 37299,
+    "sha256": "db20ca58290b922bb4b92108842a1ff2174e213148da35754906ee51bc3b5823",
+    "mime": "application/zip",
+    "parents": [
+      "1vjAqL2XTV4Q0SFtLhBxpkCxUiJ356dZX"
+    ]
+  },
+  "technical_precedent": {
+    "name": "MISSION_J3_P10_ARCHITECTURE_C_MANUSCRIPT_REPRODUCIBILITY_AUDIT_V1.json",
+    "id": "1v6L4Zbb6a8_mRAv6lyStRTmuLezAzhSB",
+    "bytes": 21612,
+    "sha256": "8131e2a33339d71e07ec95ac59d056563907bbefd2e8f4861678080eb371fc13",
+    "mime": "application/json",
+    "parents": [
+      "1hOlm8KrWYUbKkkrK2RtEnTCLgU3pF2FD"
+    ]
+  },
+  "initial_head": "V44",
+  "initial_controls_and_selected_records": [
+    {
+      "name": "MISSION_J3_P10_ALT_CAND_01_L2_CANONICAL_SELECTOR_AND_SUPERSESSION_MANIFEST_V1.json",
+      "id": "1JxW8KDyld65r5P1P2gbvsmsl0IsfKQS1",
+      "bytes": 62511,
+      "sha256": "f068f1ab4e1670732cabbd4ba5b93c6ffe7b050b9c8e94ec1f2e72dbf1b27b0f",
+      "mime": "application/json",
+      "parents": [
+        "1QYIBOjrYtao1Ib0TSo2XHVheMTqZGb6k"
+      ]
+    },
+    {
+      "name": "MISSION_J3_P10_ALT_CAND_01_L2_CANONICAL_ACTIVATION_AND_READBACK_RECEIPT_V1.json",
+      "id": "1WP40HM-tetZJwScY8j3uR70ubOv5xtwk",
+      "bytes": 48299,
+      "sha256": "9b09510d1d5eb81dbe1700dedd6f47225c362d31ffbb9553cbafb947c238fc06",
+      "mime": "application/json",
+      "parents": [
+        "1QYIBOjrYtao1Ib0TSo2XHVheMTqZGb6k"
+      ]
+    },
+    {
+      "name": "MISSION_J3_MATHEMATICAL_REALITY_CANONICAL_THEOREM_LEDGER_V42.csv",
+      "id": "1CcHuhEE5vt-TyRxtsvFOruPc8HK14YyI",
+      "bytes": 10399677,
+      "sha256": "438327800e0ac4a7f93b1d1f23b7d897ac254ba7f72135147917b4af8fea8a37",
+      "mime": "text/csv",
+      "parents": [
+        "1QYIBOjrYtao1Ib0TSo2XHVheMTqZGb6k"
+      ]
+    },
+    {
+      "name": "MISSION_J3_CROSS_LANE_THEOREM_COMPOSITION_AND_NONTRANSFER_MATRIX_V40.csv",
+      "id": "15PNofJnyRWH8_F0pI0M6Z-pGsc10zs_R",
+      "bytes": 395327,
+      "sha256": "31a79fccbd5adf11fc3bef6d8045bdee89ccc9adff34eee2c71d045bb7957cfb",
+      "mime": "text/csv",
+      "parents": [
+        "1QYIBOjrYtao1Ib0TSo2XHVheMTqZGb6k"
+      ]
+    },
+    {
+      "name": "MISSION_J3_CORE_AND_TIER1_FRONTIER_PROOF_DAG_AND_MISSING_INTERFACE_REGISTER_V43.json",
+      "id": "1-_Vh3JhPlS5yHJ-evYMuMI7vyw25wMvU",
+      "bytes": 1308641,
+      "sha256": "fce4f42ed821b3bdd0d5c474a033555b3c4672a0b29813ea34a90979671ada69",
+      "mime": "application/json",
+      "parents": [
+        "1QYIBOjrYtao1Ib0TSo2XHVheMTqZGb6k"
+      ]
+    },
+    {
+      "name": "MISSION_J3_POST_ADJUDICATION_TRANSACTION_AND_WRITE_THROUGH_CENSUS_V44.csv",
+      "id": "1ed2IeoWodGVVSizO2WyiyRE35Pij2OCM",
+      "bytes": 599055,
+      "sha256": "d0b8ce787113c194b67d28e7c2568c98985df630266c5105d18cc12c0393c589",
+      "mime": "text/csv",
+      "parents": [
+        "1QYIBOjrYtao1Ib0TSo2XHVheMTqZGb6k"
+      ]
+    }
+  ],
+  "initial_changeset": "1dbf08e6bc4648cfb0a296d81da6bd39996785829d161fd092b6a5e9bec492d6",
+  "initial_result": "V44_UNIQUE_EFFECTIVE_HEAD",
+  "effective_head": "V45",
+  "activation": "V45_UNIQUE_EFFECTIVE_HEAD",
+  "changeset": "3c109278873ed656d96ac18396301d61222b48f6b65b32bf5f515da01cbc2b4b",
+  "advancement": {
+    "controls": [
+      {
+        "name": "MISSION_J3_E893_I2A_CUBIC_CANONICAL_ACTIVATION_AND_READBACK_RECEIPT_V1.json",
+        "id": "1MJe5lCVGJteQyFdgQx_BAaFyhf9xzmop",
+        "bytes": 55737,
+        "sha256": "c178219ededef2bbc1a6ab77475f02ecb54672ce9100ef92e5c5bcc5cad54364",
+        "mime": "application/json",
+        "parents": [
+          "13V1NVfSfGQe1IR6XT3uASH4yzw_KSW8u"
+        ]
+      },
+      {
+        "name": "MISSION_J3_E893_I2A_CUBIC_CANONICAL_SELECTOR_AND_SUPERSESSION_MANIFEST_V1.json",
+        "id": "1mqxFxR6zEEJ2cuwF32KNyiNWHre3HV_m",
+        "bytes": 79158,
+        "sha256": "48275bfddde5b1539edd4b3fdeedcc62232661676f2ce83f782be7655fe71fdd",
+        "mime": "application/json",
+        "parents": [
+          "13V1NVfSfGQe1IR6XT3uASH4yzw_KSW8u"
+        ]
+      }
+    ],
+    "readback": [
+      {
+        "name": "MISSION_J3_MATHEMATICAL_REALITY_CANONICAL_THEOREM_LEDGER_V43.csv",
+        "id": "1FdLq1O9JvYd8NuLFPcFtHp71f3RXAFBn",
+        "bytes": 10412457,
+        "sha256": "704471975210f85f9c4307743ae3ee15c1647ba37e68a00b0b92a6e601132a43",
+        "mime": "text/csv",
+        "parents": [
+          "13V1NVfSfGQe1IR6XT3uASH4yzw_KSW8u"
+        ]
+      },
+      {
+        "name": "MISSION_J3_CORE_AND_TIER1_FRONTIER_PROOF_DAG_AND_MISSING_INTERFACE_REGISTER_V44.json",
+        "id": "1q5ZN6Tye7dZYq-J_1B1qvGckVGtR82-w",
+        "bytes": 1455243,
+        "sha256": "7ff67c60d0b356408c99094c788d4431151a96a3447b7322813547e75dd35f22",
+        "mime": "application/json",
+        "parents": [
+          "13V1NVfSfGQe1IR6XT3uASH4yzw_KSW8u"
+        ]
+      },
+      {
+        "name": "MISSION_J3_CROSS_LANE_THEOREM_COMPOSITION_AND_NONTRANSFER_MATRIX_V41.csv",
+        "id": "1Nl2GHW03FoCLChKYPrd4biiM1FTt2igL",
+        "bytes": 402835,
+        "sha256": "ba8d7b368290a95956a6da894ec1cdd4852412fe8d602bf98736ab6f544b12f2",
+        "mime": "text/csv",
+        "parents": [
+          "13V1NVfSfGQe1IR6XT3uASH4yzw_KSW8u"
+        ]
+      },
+      {
+        "name": "MISSION_J3_GLOBAL_CURRENT_STATE_RECONCILIATION_REGISTER_V32.json",
+        "id": "1-WlmrrDgUdCx4wqWsO997MA26pQeQ5Ht",
+        "bytes": 2215713,
+        "sha256": "b639eff404f4b967ca4a29742eb732ce7af319ba75310ff29be6792e6cda9e7f",
+        "mime": "application/json",
+        "parents": [
+          "13V1NVfSfGQe1IR6XT3uASH4yzw_KSW8u"
+        ]
+      },
+      {
+        "name": "MISSION_J3_POST_ADJUDICATION_TRANSACTION_AND_WRITE_THROUGH_CENSUS_V45.csv",
+        "id": "1XwrUVHL-9m42_sxpQpF1FvF_VSWOqTv5",
+        "bytes": 600498,
+        "sha256": "9f07952145a23a89aa5713566a869d0d47472d1f0daec0378267f62caa695535",
+        "mime": "text/csv",
+        "parents": [
+          "13V1NVfSfGQe1IR6XT3uASH4yzw_KSW8u"
+        ]
+      },
+      {
+        "name": "MISSION_J3_E893_I2A_CUBIC_CANONICAL_DELTA_AND_PRESERVATION_REGISTER_V1.json",
+        "id": "1z3t21mQMInEM4rj9aNQDnVU2ed7R5bRy",
+        "bytes": 159075,
+        "sha256": "33b66c2d7d36a0dbcfe767c3f55fff9bdaf39a1904124633894758d9f4f44909",
+        "mime": "application/json",
+        "parents": [
+          "13V1NVfSfGQe1IR6XT3uASH4yzw_KSW8u"
+        ]
+      },
+      {
+        "name": "MISSION_J3_E893_I2A_CUBIC_CANONICAL_PRESTATE_POSTSTATE_VALIDATION_V1.json",
+        "id": "1ExlPxu4fJCFTSGZI8Wq9QdRPZ74ccjw8",
+        "bytes": 125768,
+        "sha256": "41b003c82d20aa63c2fb9c95780ae0dfb1ad32149647d54ccb810e84a0d9b71c",
+        "mime": "application/json",
+        "parents": [
+          "13V1NVfSfGQe1IR6XT3uASH4yzw_KSW8u"
+        ]
+      },
+      {
+        "name": "MISSION_J3_E893_I2A_CUBIC_CANONICAL_ARITHMETIC_NONREGRESSION_CERTIFICATE_V1.json",
+        "id": "19LCmTtNUpUB3ojZnmjiDSjCeIcp0Mq60",
+        "bytes": 21744,
+        "sha256": "465b15cd28c670a8ce936c468a96d91991848a58f215dafd58af1c1b27425c9e",
+        "mime": "application/json",
+        "parents": [
+          "13V1NVfSfGQe1IR6XT3uASH4yzw_KSW8u"
+        ]
+      },
+      {
+        "name": "MISSION_J3_E893_I2A_CUBIC_CANONICAL_CHANGESET_MANIFEST_V1.json",
+        "id": "1kCi1FP2OF-fioJ1HqEPgNZmkC29Tu_Zx",
+        "bytes": 19613,
+        "sha256": "baac66e3a5787be09c6a3da72f1748409d559982a6bb776d6d8a8f5d4cce881f",
+        "mime": "application/json",
+        "parents": [
+          "13V1NVfSfGQe1IR6XT3uASH4yzw_KSW8u"
+        ]
+      },
+      {
+        "name": "MISSION_J3_POST_RECONCILIATION_PORTFOLIO_AND_FRONTIER_MAP_V25.json",
+        "id": "1EC9uTOEOGbBc3a9LCIyrFHiKazrswp9I",
+        "bytes": 401362,
+        "sha256": "b41b42b7170955a96af779f516b642fc896085686aa5e0d8171beb79c73e38ac",
+        "mime": "application/json",
+        "parents": [
+          "1V6DwZYFF1nKO07SofnRZOl8lMfR6DL0M"
+        ]
+      },
+      {
+        "name": "MISSION_J3_ROUTE_RETIREMENT_REACTIVATION_AND_TRIGGER_REGISTER_V26.json",
+        "id": "1oYW0k2sfuRvONfM5AuCwfdbHnXn8ax8I",
+        "bytes": 597569,
+        "sha256": "04af6a6892d6a1feed897c79132d24aa3a1ef4e1cac7c54153789b6c8d693a96",
+        "mime": "application/json",
+        "parents": [
+          "1NiwAxAa7ay7NRvdA8Gysx116EZewFFnn"
+        ]
+      },
+      {
+        "name": "MISSION_J3_POST_ADJUDICATION_CLARIFIED_CROSS_PROBLEM_STUDY_ROADMAP_V11.json",
+        "id": "16HAXl2Q8PZhXLzIKxCv18fbWBYYnj9C6",
+        "bytes": 73094,
+        "sha256": "f6b07430b534ff52501f5c5f562969a3def62bd4fed97eaca7059d8bda64d357",
+        "mime": "application/json",
+        "parents": [
+          "1YjVNlB67bU8HISWnja4B9MBzdfIDC6eg"
+        ]
+      },
+      {
+        "name": "MISSION_J3_APPEND_ONLY_DELTA_APPLICATION_AND_COLLISION_REGISTER_V24.csv",
+        "id": "1Tm_5ukrNQi6Z8rHMOa9YQ34uN_-UP7d-",
+        "bytes": 1955349,
+        "sha256": "979973498ecf64a94a5c899eb4ee7f403aeb894a748aeed31d07f0f556ac633d",
+        "mime": "text/csv",
+        "parents": [
+          "1QzwhJt1TH6f6isam9sz87oqeWlnEV8v-"
+        ]
+      },
+      {
+        "name": "MISSION_J3_ARBITRARY_FIXED_BASE_CONDITIONAL_ORDER_MULTIPLICITY_CANONICAL_THEOREM_SET_V25.csv",
+        "id": "1H0SWFP8o1ifJWjRSmC0tVXRHopupy4qX",
+        "bytes": 85502,
+        "sha256": "5a0db297b2fb0c089ea27f9e24c0819b480b385158f6765def9ad0341d2fc979",
+        "mime": "text/csv",
+        "parents": [
+          "1V6DwZYFF1nKO07SofnRZOl8lMfR6DL0M"
+        ]
+      },
+      {
+        "name": "MISSION_J3_ARBITRARY_FIXED_BASE_CONDITIONAL_ORDER_MULTIPLICITY_DEFINITION_HYPOTHESIS_AND_QUANTIFIER_REGISTER_V25.json",
+        "id": "1a3B2DxECVYoAvzFYFsSZ6R3mEfU0YJcT",
+        "bytes": 51095,
+        "sha256": "1fb43d59e3354c355f2d5906bb848e8a2430dbb82df46e1bb1e828f090313e44",
+        "mime": "application/json",
+        "parents": [
+          "1V6DwZYFF1nKO07SofnRZOl8lMfR6DL0M"
+        ]
+      },
+      {
+        "name": "MISSION_J3_RECOVERABLE_CORPUS_MATHEMATICAL_PRIORITY_LEDGER_PROJECTION_V25.md",
+        "id": "1F0yvUYPppHHZmRKKrnL5v5DL0AIAf9HL",
+        "bytes": 18965,
+        "sha256": "141c955540f0eab30a588c2dcaf67e98a1320e3c7b8370f6db8f614bc467de39",
+        "mime": "text/markdown",
+        "parents": [
+          "1V6DwZYFF1nKO07SofnRZOl8lMfR6DL0M"
+        ]
+      },
+      {
+        "name": "MISSION_J3_ARBITRARY_FIXED_BASE_PRIOR_ART_AND_NONTRANSFER_REGISTER_V25.csv",
+        "id": "1BflXgfFxKSgkzzc-gevUfh2JRtb-Gdpg",
+        "bytes": 53209,
+        "sha256": "81dc053ae35db655f9b7eb62be0d3f72198f9bba01eb84876b4bab907e9677ff",
+        "mime": "text/csv",
+        "parents": [
+          "1V6DwZYFF1nKO07SofnRZOl8lMfR6DL0M"
+        ]
+      },
+      {
+        "name": "MISSION_J3_P10_EXPLICIT_PENCIL_SIMULTANEOUS_PRIME_ESCAPE_CANONICAL_THEOREM_SET_V33.csv",
+        "id": "15SfkfakjxXJge09xA7zl2KHbJHkWdu0C",
+        "bytes": 96937,
+        "sha256": "1f620d02be68769d147ef2dc7b081da65a9624447469dc647c62c289fa00199c",
+        "mime": "text/csv",
+        "parents": [
+          "1T8pHnivqeLcYnCG2Vsw8ZRlunHNKZOS4"
+        ]
+      },
+      {
+        "name": "MISSION_J3_P10_EXPLICIT_PENCIL_SIMULTANEOUS_PRIME_ESCAPE_CANONICAL_ANNOTATION_AND_BINDING_REGISTER_V33.json",
+        "id": "1WXjbtwAg6Gyzwte-k_Tgtc7qkuTx6mh9",
+        "bytes": 50085,
+        "sha256": "86822d1cde703d473cc3a9b0ced979ee389af57dbb8b9190e333451e4742d362",
+        "mime": "application/json",
+        "parents": [
+          "1T8pHnivqeLcYnCG2Vsw8ZRlunHNKZOS4"
+        ]
+      }
+    ],
+    "root_count": 862
+  },
+  "verification": [
+    "Searched saved titles, then exact and fragment Drive names. Complete direct listings of M and adjudication folders and ID-based raw reads resolved all inputs. M1, M2 and adjudication manifest match the Director digests.",
+    "M7 binds M1–M6. The adjudication manifest binds M1–M7, R5, the V44 records and three substantive adjudication files. The detached delivery record binds the manifest. All five adjudication files also match the original archive.",
+    "Initial complete shared root contained 860 entries. Inspected the named packages and 10 other post-selector folders. No conflicting correction, newer manuscript, execution of either edit or competing selector found. Both approved find strings occur exactly once and both execution flags were false.",
+    "V44 selector and receipt match across 15 slots, with no recorded rollback. The 33-field composition equals the adjudication register. The 12 package inputs and six V44 authority objects also passed fresh Drive metadata checks.",
+    "The later shared-root listing had 862 entries. The only additions were this delivery folder and the E893 integration. Its V45 selector binds the V44 predecessor. The matching V45 receipt reports unique activation with no rollback. The changeset and 15 selections agree. Read back nine staged members and fifteen selections, nineteen unique objects.",
+    "Physical matrix V40 to V41 preserves the full C-PDJ-Z2 row byte for byte. Physical ledger V42 to V43 preserves all 41 T1PDJ rows byte for byte. The unrelated advancement leaves the corrections, source, ownership and conditional status unchanged."
+  ],
+  "row_sha256_with_terminator": "1abb7eeabe00a042e8666b1d63b032c82416f07c995c08c5a2263d2537b92c25",
+  "T1PDJ_concatenated_line_sha256": "66a92fde43e0c8f9b9266608d4595df9ff7dda2badeda85c78de189557e49905",
+  "composition_row": {
+    "composition_id": "C-PDJ-Z2",
+    "destination": "P10 compatible-base extension at prime conductors",
+    "attempted_composition": "Assume universal Schinzel H. For each fixed compatible nonempty finite B and each fixed vector (k_b) of positive integers there exist infinitely many distinct primes p with E_b(p)>=k_b simultaneously for all b in B. E_b(p)=#{prime q: q does not divide b and ord_q(b)=p}.",
+    "components_canonical_owners": "T1PDJ.LEMMA-Z; T1PDJ.LEMMA-Z-LIFT; T1PDJ.THM-J; T1PDJ.PREM-ECONOMY; universal H",
+    "gate_base": "Every nonempty finite set B of integers at least 2, of one parity, with 3 dividing every element or none.",
+    "gate_conductor_or_selection": "Choose u first, fixing F_T(u). Universal H applies to that fixed family.",
+    "gate_quantifier": "Fix B,W then k and the linear family; select u using H.LIN; fix F_T(u); use H(F_T) to obtain infinitely many t, then p and all q.",
+    "gate_statistic": "",
+    "gate_direction": "",
+    "gate_population": "One fixed B and one positive vector at a time.",
+    "gate_denominator": "",
+    "gate_rate": "",
+    "gate_exceptional_set": "",
+    "gate_arithmetic_realizability": "",
+    "classification": "CONDITIONAL_COMPOSITION",
+    "missing_interfaces": "MI-J-01 is still open unconditionally.",
+    "duplication_and_novelty": "Derived composition. Preserve prior Design-J return and specialized owners.",
+    "consequence_if_closed": "",
+    "nonpromotion": "No uniform onset, effective bound, density, eventual-all-conductors theorem, unconditional P10, incompatible or composite-conductor extension, or single p for every target.",
+    "v2_disposition": "",
+    "v2_review_status": "SURVIVES_AS_CONDITIONAL_COMPOSITION",
+    "v2_implication_status": "",
+    "v2_conclusion_owner": "",
+    "v2_supersession_or_refutation": "",
+    "v2_score_credit": "",
+    "v2_authority": "MISSION_J3_P10_LEMMA_Z_CLAIM_BY_CLAIM_ATTACK_AND_DISPOSITION_REGISTER_V1.csv",
+    "v3_disposition": "",
+    "v3_disposition_basis": "",
+    "v3_forward_bridge": "",
+    "v3_return_bridge": "",
+    "v3_dependency_readiness": "",
+    "v3_review_status": "",
+    "v3_authority": ""
+  },
+  "disposition": "ACCEPTED_WITH_NONBLOCKING_EDITORIAL_CORRECTIONS",
+  "authorized_edits": [
+    {
+      "id": "NC1",
+      "location": "M1 §1, lines 105–107, M2 p. 2, M3 Jar [3]. Apply to M5 only if that note is reused.",
+      "find": "positive rational tuples",
+      "replace": "tuples of positive rationals, each different from 1",
+      "basis": "Järviniemi, preprint Corollary 1.2, p. 2. Retain GRH and locator. At an odd prime the orders of 1 and 2 cannot agree. At 2 the latter is a nonunit.",
+      "effect": "Historical statement only. Theorem A requires b ≥ 2. No GRH dependency enters the proof.",
+      "ruling": "ADOPT_IN_ONE_NONBLOCKING_EDITORIAL_BATCH",
+      "executed": false
+    },
+    {
+      "id": "NC2",
+      "location": "M1 §8, lines 619–623 from Given through statement. M2 p. 11.",
+      "find": "Given a qualifying tuple from another\nsource, the proof from \\eqref{root} onward uses only the corresponding\nnonlinear instance. In the proof given here, universal H supplies\nboth conclusions in sequence. Admissibility on its own gives neither\nprime-production statement.",
+      "replace": "For a tuple satisfying the local data and bounds used in §5.1, the argument from \\eqref{root} onward requires only the corresponding nonlinear instance of H. The general proof uses universal H in sequence. When $K=1$, Dirichlet’s theorem already supplies the linear prime values.",
+      "basis": "The specialized negative shifts, character parameters, prime multipliers and bounds must hold. At K=1 the linear product test gives gcd(M,n₀−d₁)=1. Primes in this reduced class give unbounded positive u. This removes no general nonlinear requirement.",
+      "effect": "Clarifies sufficient inputs. Retain Proposition 5.1, the general invocation of H, and the fixed-family order of §7. No assertion of logical necessity.",
+      "ruling": "ADOPT_IN_ONE_NONBLOCKING_EDITORIAL_BATCH",
+      "executed": false
+    }
+  ],
+  "M5": "Line 51 refers to the positive-rational case. Its wording was not reused. The historical note remains unchanged and is not reissued.",
+  "earlier_work": "Wójcik with Stewart (1975) supports a two-witness comparison. The adjudication does not derive arbitrary simultaneous quotas from it. No new priority claim or chronology change.",
+  "boundary": "Read-only canonical observations at the stated snapshots. Drive offers no global writer lock. No new proof review, research, priority search, canonical write, transfer, unconditional promotion, publication, submission or successor."
+}
