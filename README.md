@@ -1,33 +1,28 @@
-# PrimeIndex
-PrimeIndex: Erdős-related multiplicative-order conjectures
+# Simultaneous Multiplicities of Prime Multiplicative Orders under Schinzel’s Hypothesis H
 
-## Published P10 preprint
+**Author:** Edgar Espinoza  
+**Published preprint:** [Hexagon, version 1 (December 18, 2026)](https://<scrubbed-url-domain>/2612.03768v1)  
+**Zenodo DOI:** [10.5281/zenodo.25690957](https://<scrubbed-url-domain>/10.5281/zenodo.25690957)
 
-**Simultaneous Multiplicities of Prime Multiplicative Orders under Schinzel’s Hypothesis H** (Edgar Espinoza, Hexagon, version 1, December 18, 2026):
-https://<scrubbed-url-domain>/2612.03768v1
-10.5281/zenodo.25690957
-Hexagon identifier: `hexagon:2612.03768v1` (this is **not** a DOI).
+## Abstract
 
-The corresponding manuscript PDF and LaTeX source are included in this repository as `MISSION_J3_P10_ARCHITECTURE_C_MANUSCRIPT_V2.pdf` and `MISSION_J3_P10_ARCHITECTURE_C_MANUSCRIPT_V2.tex`.
+Assume Schinzel’s Hypothesis H. Let \(B\) be a nonempty finite set of integers at least two, all of the same parity and either all divisible by three or all coprime to three. For any prescribed positive integers \(k_b\), there are infinitely many primes \(p\) such that, for every \(b\in B\), the multiplicative order of \(b\) is exactly \(p\) modulo at least \(k_b\) distinct primes.
 
-**Zenodo:** DOI and record URL have not yet been verified. Do not cite a placeholder DOI. Once the record is published and its exact DOI confirmed, add the version DOI and/or concept DOI here and link this repository and Hexagon from the Zenodo metadata.
+The proof combines an unconditional local construction with two applications of Schinzel’s Hypothesis H. The case \(B=\{2\}\) concerns distinct prime factors of Mersenne numbers with prime exponent.
 
-## Mathematical status
+## Manuscript and supporting materials
 
-Result: Conditional mathematical theorem.
-Assumption: Schinzel's Hypothesis H.
-Verification: AI-assisted mathematical review; independent human verification not yet obtained.
-Problem status: The broader conjecture remains unresolved.
-Historical priority: Undetermined.
+This repository contains the manuscript in PDF and LaTeX formats, references, and supporting correction and verification records. The published version is available through [Hexagon](https://<scrubbed-url-domain>/2612.03768v1).
 
-## Mathematical problem
+## Scope and verification
 
-**Erdős-related multiplicative-order conjectures**
+The principal theorem is **conditional on Schinzel’s Hypothesis H**. It does not resolve the broader unconditional multiplicative-order conjectures.
 
-Mission J3 designation: P10
+Artificial intelligence substantially assisted the mathematical development, proof writing, and review. The arguments underwent AI-assisted adversarial examination and correction. Independent human mathematical verification and formal proof-assistant certification have not been obtained. Historical priority remains undetermined. Mathematical criticism and corrections are welcome.
 
-This research investigates multiplicities of prime divisors having prescribed multiplicative orders, including the possibility of arbitrarily large exact-order prime fibres.
+## Citation and links
 
-The Architecture C manuscript develops conditional results concerning simultaneous multiplicative-order multiplicities for compatible integer bases, assuming Schinzel's Hypothesis H.
+- [Published preprint on Hexagon](https://<scrubbed-url-domain>/2612.03768v1)
+- [Zenodo DOI](https://<scrubbed-url-domain>/10.5281/zenodo.25690957)
 
-The broader unconditional problems remain open. The manuscript does not claim to resolve Erdős's original conjecture.
+The DOI above is retained from the repository's previously supplied citation; its landing-page metadata was not independently confirmed during this README edit.
