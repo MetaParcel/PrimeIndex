@@ -2,6 +2,7 @@
 
 **Author:** Edgar Espinoza  
 **Published preprint:** [Hexagon, version 1 (December 18, 2026)](https://<scrubbed-url-domain>/2612.03768v1)  
+**Hexagon identifier:** [`hexagon:2612.03768v1`](https://<scrubbed-url-domain>/2612.03768v1)  
 **Zenodo DOI:** [10.5281/zenodo.25690957](https://<scrubbed-url-domain>/10.5281/zenodo.25690957)
 
 ## Abstract
@@ -22,7 +23,7 @@ Artificial intelligence substantially assisted the mathematical development, pro
 
 ## Citation and links
 
-- [Published preprint on Hexagon](https://<scrubbed-url-domain>/2612.03768v1)
-- [Zenodo DOI](https://<scrubbed-url-domain>/10.5281/zenodo.25690957)
+- **Hexagon preprint:** Edgar Espinoza, *Simultaneous Multiplicities of Prime Multiplicative Orders under Schinzel’s Hypothesis H*, Hexagon preprint [`hexagon:2612.03768v1`](https://<scrubbed-url-domain>/2612.03768v1) (2026).
+- **Zenodo archive:** [DOI: 10.5281/zenodo.25690957](https://<scrubbed-url-domain>/10.5281/zenodo.25690957).
 
-The DOI above is retained from the repository's previously supplied citation; its landing-page metadata was not independently confirmed during this README edit.
+The Hexagon identifier is a publication identifier, not a DOI. The Zenodo DOI was supplied in this repository; its landing-page metadata has not been independently verified in this edit.
