@@ -5,7 +5,7 @@ PrimeIndex: Erdős-related multiplicative-order conjectures
 
 **Simultaneous Multiplicities of Prime Multiplicative Orders under Schinzel’s Hypothesis H** (Edgar Espinoza, Hexagon, version 1, December 18, 2026):
 https://<scrubbed-url-domain>/2612.03768v1
-
+10.5281/zenodo.25690957
 Hexagon identifier: `hexagon:2612.03768v1` (this is **not** a DOI).
 
 The corresponding manuscript PDF and LaTeX source are included in this repository as `MISSION_J3_P10_ARCHITECTURE_C_MANUSCRIPT_V2.pdf` and `MISSION_J3_P10_ARCHITECTURE_C_MANUSCRIPT_V2.tex`.
